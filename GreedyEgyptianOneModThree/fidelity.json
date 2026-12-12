@@ -1,0 +1,404 @@
+{
+  "schema_version": 2,
+  "target": "GreedyEgyptianOneModThree",
+  "spec_module": "Challenge",
+  "spec_sha256": "246d5fda6936fb57447ca56f2c0618cb816a244ded45e5bd5ea034e62a7f0400",
+  "sources_sha256": "0315a5cf56f4a19bfa5094e726945b46ae7846ca55c3aea8c517db818d02105c",
+  "discipline": "pure-math",
+  "scope": {
+    "ceiling": "The sixteen compared theorem statements in the informal claim ledger.",
+    "covered": [
+      "The 16 compared propositions, their 14 definitions, 31 definition tests and nine outer-binder witnesses.",
+      "The dependency reports for all 78 declarations named by Verify.lean."
+    ],
+    "not_covered": [
+      "The wider two-ending conjecture, the odd-denominator termination question and other progressions.",
+      "Historical priority and one-block entrance into the historical six-class subset.",
+      "Independent rebuilding of the full Lean project."
+    ]
+  },
+  "external_hypotheses": [],
+  "open_problems": [],
+  "footgun_signoffs": [],
+  "definitions_audited": [
+    {
+      "name": "GreedyEgyptianOneModThree.InProg",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.IsGreedyDenom",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.GreedyStep",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.GreedyNeverStops",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.IsDistinctGreedyDenom",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.unitSum",
+      "fidelity": "qualified"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.trapResidues",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.InTrap",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.trap57Residues",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.InTrap57",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.CongrMod",
+      "fidelity": "exact"
+    },
+    {
+      "name": "GreedyEgyptianOneModThree.IsLowestTerms",
+      "fidelity": "exact"
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "GreedyEgyptianOneModThree.InProg",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 15. Natural indices start at zero, so the first member is c and a zero stride gives the singleton {c}.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Natural indices start at zero, so the first member is c and a zero stride gives the singleton {c}."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.IsGreedyDenom",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 16. The universal lower bound ranges over all admissible progression members. The inequalities 0 < q ≤ p*d force both p and d positive.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The universal lower bound ranges over all admissible progression members. The inequalities 0 < q ≤ p*d force both p and d positive."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.GreedyStep",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 17. The two positive state denominators and the positive chosen d allow division of the update identity by their product. This gives exactly y = x − 1/d as rational values.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two positive state denominators and the positive chosen d allow division of the update identity by their product. This gives exactly y = x − 1/d as rational values."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.GreedyNeverStops",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 18. One sequence starts at the exact input pair and takes a step at every natural index. A zero remainder has no admissible next denominator.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "One sequence starts at the exact input pair and takes a step at every natural index. A zero remainder has no admissible next denominator."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.IsDistinctGreedyDenom",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 19. Both the candidate and every competitor in the minimum test must be absent from the history.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Both the candidate and every competitor in the minimum test must be absent from the history."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 19. The prefix List.range n mapped by D contains exactly the earlier choices. The update uses D n itself at each step of a single infinite orbit.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The prefix List.range n mapped by D contains exactly the earlier choices. The update uses D n itself at each step of a single infinite orbit."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.unitSum",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 20. The base pair is (0,1). Prepending d to a tail with pair (A,B) gives (B+A*d,B*d). The second component is the product of all entries, so the rational interpretation requires positive entries.",
+      "restrictions": [
+        "The returned pair represents a rational sum only for lists of positive entries."
+      ],
+      "restriction_excerpts": [
+        "second component `0` if `0 ∈ ds`",
+        "whenever every entry of `ds` is positive (`∀ d ∈ ds, 0 < d`)",
+        "`IsDistinctUnitFractionSum` enforces `0 < d` for every entry"
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "The base pair is (0,1). Prepending d to a tail with pair (A,B) gives (B+A*d,B*d). The second component is the product of all entries, so the rational interpretation requires positive entries."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 20. The list must be duplicate-free, with each denominator positive and allowed. The target denominator is positive, and cross multiplication compares rational values.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The list must be duplicate-free, with each denominator positive and allowed. The target denominator is positive, and cross multiplication compares rational values."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.trapResidues",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 21. All 22 entries agree in value and order. They are distinct canonical representatives modulo 1050.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "All 22 entries agree in value and order. They are distinct canonical representatives modulo 1050."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.InTrap",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 21. A natural multiple of 1050 is added to one listed representative. This includes each representative itself.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A natural multiple of 1050 is added to one listed representative. This includes each representative itself."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.trap57Residues",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 22. The ordered list consists of 5254 and 5401, both strictly between 0 and 5439.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The ordered list consists of 5254 and 5401, both strictly between 0 and 5439."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.InTrap57",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 22. The natural quotient and a listed remainder give exactly the two specified residue classes modulo 5439.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The natural quotient and a listed remainder give exactly the two specified residue classes modulo 5439."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.CongrMod",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 23. Independent natural shifts on the two sides allow differences of either sign. At modulus zero the equation reduces to equality.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Independent natural shifts on the two sides allow differences of either sign. At modulus zero the equation reduces to equality."
+    },
+    {
+      "decl": "GreedyEgyptianOneModThree.IsLowestTerms",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 24. Both denominators are positive and cross multiplication fixes the value. The gcd condition applies to the proposed reduced representative.",
+      "restrictions": [],
+      "restriction_excerpts": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Both denominators are positive and cross multiplication fixes the value. The gcd condition applies to the proposed reduced representative."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "A natural number `Q` lies in `InTrap` if and only if `Q ≡ 1 (mod 2)`, `Q ≡ 2 (mod 3)`, `Q ≡ 0 or 5 (mod 7)`, and `Q mod 25 ∈ {2, 4, 6, 7, 9, 14, 16, 17, 19, 21, 24}`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.inTrap_iff_prime_powers",
+      "lean_statement_sha256": "454e427117f387f9d84b07200ad1268e15b4d20ae603040504b593b53b266461",
+      "is_main": false,
+      "role": "auxiliary",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous"
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "For any `c, k, p, q : Nat` with `0 < c`, `0 < k`, `0 < q`, `c * p < q`, and `k * p ≤ q`, along every infinite memoryless greedy orbit `s` starting at `(p, q)` the chosen greedy denominators strictly increase at every step (`d1 < d2`), and consequently `GreedyNeverStops c k p q` implies `DistinctGreedyNeverStops c k p q`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct",
+      "lean_statement_sha256": "bd5edd5a34abd3ca5af3522b93a750b72bc390a1b3a323c1ff6b3ab66909f787",
+      "is_main": false,
+      "role": "auxiliary",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous"
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "For every `Q` with `InTrap Q`, there is an infinite `GreedyStep 1 3` orbit `s` from `(1, Q)` whose reduced fractions at steps `6b, 6b + 1, 6b + 2, 6b + 3, 6b + 4, 6b + 5` have exact lowest-terms numerators `1, 2, 3, 4, 5, 6` respectively, with the denominator `q0` at every `6b` again satisfying `InTrap q0`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.trap_six_step_staircase",
+      "lean_statement_sha256": "990647e857b0cae7ba5873c37791339e241bba3ab6adcfcd798753d788be5159",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous"
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "For every `Q` with `InTrap Q`, both the distinct-denominator and memoryless `1 mod 3` greedy algorithms starting at `1 / Q` never terminate.",
+      "lean_theorem": "GreedyEgyptianOneModThree.inTrap_never_stops",
+      "lean_statement_sha256": "a81924bcd1f7e4cf5e4bb8a5641acb884adb17824d290c9c69dda02c6c63b6e1",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous"
+    },
+    {
+      "claim_id": "C05",
+      "informal_statement": "For `3/17` and denominators `1 mod 3`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[7, 34, 238]` is a finite distinct `1 mod 3` unit-fraction sum for `3/17` (`3/17 = 1/7 + 1/34 + 1/238`).",
+      "lean_theorem": "GreedyEgyptianOneModThree.three_seventeenths_counterexample",
+      "lean_statement_sha256": "46f8a0eca13a2790f7cce99a80518ca38014a49552201790470b107d200a58bc",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C06",
+      "informal_statement": "For `1/77` and denominators `1 mod 3`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[88, 616]` is a finite distinct `1 mod 3` unit-fraction sum for `1/77` (`1/77 = 1/88 + 1/616`).",
+      "lean_theorem": "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample",
+      "lean_statement_sha256": "8bea50997c50fe47e6f6195a5cc9b5ca1ff42f1c61b85385d147f58bef6f38a2",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C07",
+      "informal_statement": "For `1/119` and denominators `1 mod 3`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[136, 952]` is a finite distinct `1 mod 3` unit-fraction sum for `1/119` (`1/119 = 1/136 + 1/952`).",
+      "lean_theorem": "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample",
+      "lean_statement_sha256": "a1d30ae57b8f2356816c653049e8b247bcbffebac384205a5149e75910211794",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C08",
+      "informal_statement": "Restricting denominators to `1 mod 6` (`1, 7, 13, 19, ...`), both the distinct-denominator and memoryless greedy algorithms never terminate from `1 / Q` for every `Q` with `InTrap Q` nor from `3/17`, and `[85, 1285, 4369, 4675, 764575]` is a finite distinct `1 mod 6` unit-fraction sum for `1/77` (`1/77 = 1/85 + 1/1285 + 1/4369 + 1/4675 + 1/764575`).",
+      "lean_theorem": "GreedyEgyptianOneModThree.one_mod_six_never_stops",
+      "lean_statement_sha256": "0302c7d17a560666c41130f4c53a63cf2830223f148e4a21f85993c38ad5690f",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C09",
+      "informal_statement": "For every `Q` with `InTrap57 Q` (`Q ≡ 5254` or `5401 (mod 5439)`), both the distinct-denominator and memoryless `5 mod 7` greedy algorithms starting at `1 / Q` never terminate.",
+      "lean_theorem": "GreedyEgyptianOneModThree.inTrap57_never_stops",
+      "lean_statement_sha256": "c3ad0dd3d37399b1c4f86488ff327456ef21cd98c84ba99d359252377dc03019",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous"
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "For `2/31` and denominators `5 mod 7`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[33, 40, 152, 572, 1475, 4842, 868775, 3902652]` is a finite distinct `5 mod 7` unit-fraction sum for `2/31` (`2/31 = 1/33 + 1/40 + 1/152 + 1/572 + 1/1475 + 1/4842 + 1/868775 + 1/3902652`).",
+      "lean_theorem": "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample",
+      "lean_statement_sha256": "40f2d90743e9f2f42055da5f0c17661bff0ed46f57114d2be2a3be2a577af665",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "informal_statement": "For every `p, q : Nat` and finite list `ds` of distinct positive allowed denominators satisfying `IsDistinctUnitFractionSum 1 3 p q ds`, the term count satisfies `ds.length * q ≡ p (mod 3)`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.stopping_term_count_mod_three",
+      "lean_statement_sha256": "fecf22d6f37c01b4f276336fdea191189f780cbebb7e511572ed848894901d5b",
+      "is_main": false,
+      "role": "auxiliary",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous"
+    },
+    {
+      "claim_id": "C12",
+      "informal_statement": "For every `Q` with `InTrap57 Q`, there is an infinite `GreedyStep 5 7` orbit `s` from `(1, Q)` whose reduced fractions at steps `7b, 7b + 1, 7b + 2, 7b + 3, 7b + 4, 7b + 5, 7b + 6` have exact lowest-terms numerators `1, 1, 3, 7, 1, 3, 1` respectively, with the denominator `q0` at every `7b` again satisfying `InTrap57 q0`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.trap57_seven_step_staircase",
+      "lean_statement_sha256": "3ab8a7e81b830ee25765e00c47bc85c5d411aa076385c9ba3d55623701e1efec",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous"
+    },
+    {
+      "claim_id": "C13",
+      "informal_statement": "For every `Q` with `InTrap Q`, there exist a single infinite remainder sequence `s` starting at `(1, Q)` and a single denominator sequence `D` such that at every step `n`, `D n` is simultaneously the `1 mod 3` and `1 mod 6` greedy denominator of `s n` and `s n → s (n + 1)` is simultaneously a valid `GreedyStep 1 3` and `GreedyStep 1 6` transition; the exact same common-orbit and shared-denominator property holds starting from `(3, 17)`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six",
+      "lean_statement_sha256": "2cd980e40e6c8bbe6d8cebb55ec791a706be73acdb6e7d3ed21572049bb369fb",
+      "is_main": true,
+      "role": "main",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "informal_statement": "(1) For every `q > 0` with `q ≡ 2 (mod 3)`, `q + 2` is the `1 mod 3` greedy denominator of `1 / q`, `GreedyStep 1 3 (1, q) (2, q * (q + 2))` holds, and `q * (q + 2) + 1 = (q + 1) * (q + 1)`. (2) For every `a ≥ 2`, `q > 0`, and `m` with `q + 1 = a * m` and `m ≡ 0 (mod 3)`, `m + 1` is the `1 mod 3` greedy denominator of `a / q`, `a * (m + 1) = q + (a + 1)`, `GreedyStep 1 3 (a, q) (a + 1, q * (m + 1))` holds, and `q * (m + 1) + 1 = m * (q + a)`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step",
+      "lean_statement_sha256": "91a994ffb4e0431a39e31ef7418e7c9839ae548baaf502aedc9a0af6f8b01f92",
+      "is_main": false,
+      "role": "auxiliary",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C15",
+      "informal_statement": "For every `c > 0` and `Q` with `Q + 1 = 6 * c`, setting `s = c * c`, `d1 = 6 * c + 1`, `q1 = Q * d1`, `d2 = 18 * s + 1`, `q2 = q1 * d2`, `m3 = 6 * s * (36 * s + 1)`, `d3 = m3 + 1`, `q3 = q2 * d3`, `m4 = 3 * s * (36 * s + 1) * (324 * s * s + 9 * s + 1)`, and `d4 = m4 + 1`, the first four `1 mod 3` greedy denominators from `1 / Q` are `d1`, `d2`, `d3`, `d4`, the four greedy transitions `(1, Q) → (2, q1) → (3, q2) → (4, q3) → (5, q3 * d4)` hold, `q1 + 1 = 36 * s`, `q3 + 1 = 4 * m4`, `m4 ≡ 0 (mod 3)`, `4 * d4 = q3 + 5` (unreduced fourth-step numerator `5`), and `(2, q1)`, `(3, q2)`, `(4, q3)` are in lowest terms (`IsLowestTerms`).",
+      "lean_theorem": "GreedyEgyptianOneModThree.one_mod_three_first_four_steps",
+      "lean_statement_sha256": "52a3e15008d111957f869411168a9470d3c4cc7bdc184d5ce1da2895d87f8c53",
+      "is_main": false,
+      "role": "auxiliary",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous"
+    },
+    {
+      "claim_id": "C16",
+      "informal_statement": "For every `c > 0` and `Q` with `Q + 1 = 6 * c` and the quantities `q3`, `m4`, `d4` defined as in `one_mod_three_first_four_steps`, `m4 ≡ 0` or `4 (mod 5)`, `m4 ≡ 4 (mod 5)` holds if and only if both `q3 ≡ 0 (mod 5)` and `d4 ≡ 0 (mod 5)`, and `m4 ≡ 0 (mod 5)` holds if and only if `c ≡ 0`, `2`, or `3 (mod 5)`.",
+      "lean_theorem": "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five",
+      "lean_statement_sha256": "c0ca6b54a7cff06a948c4931a7a1ee9772ce167ff8d02243aa66390641c6935f",
+      "is_main": false,
+      "role": "auxiliary",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous"
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

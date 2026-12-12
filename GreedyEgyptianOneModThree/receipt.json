@@ -1,0 +1,1427 @@
+{
+  "status": "PASS",
+  "verify_file": "GreedyEgyptianOneModThree/Verify.lean",
+  "declarations_verified": 78,
+  "axioms_stdout_sha256": "1010325be0f74a585854c0bada71227d140063cd6284ce71b8d5d843527c940b",
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 16,
+    "exact_lean_claims": 16,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 16,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "GreedyEgyptianOneModThree.greedy_never_stops_cons": "∀ {c k p q p' q' : Nat},   GreedyEgyptianOneModThree.GreedyStep c k { fst := p, snd := q } { fst := p', snd := q' } →     GreedyEgyptianOneModThree.GreedyNeverStops c k p' q' → GreedyEgyptianOneModThree.GreedyNeverStops c k p q",
+      "GreedyEgyptianOneModThree.inProg_pos": "GreedyEgyptianOneModThree.InProg 1 3 7",
+      "GreedyEgyptianOneModThree.unitSum_pos": "Eq (GreedyEgyptianOneModThree.unitSum (List.cons 7 (List.cons 34 (List.cons 238 List.nil))))   { fst := 9996, snd := 56644 }",
+      "GreedyEgyptianOneModThree.unitSum_neg": "Ne (GreedyEgyptianOneModThree.unitSum (List.cons 7 (List.cons 34 List.nil))) { fst := 1, snd := 1 }",
+      "GreedyEgyptianOneModThree.unitSum_zero_entry": "Eq (GreedyEgyptianOneModThree.unitSum (List.cons 0 List.nil)).snd 0",
+      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg": "Not (GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 2 (List.cons 4 (List.cons 4 List.nil)))",
+      "GreedyEgyptianOneModThree.trapResidues_pos": "Eq GreedyEgyptianOneModThree.trapResidues.length 22",
+      "GreedyEgyptianOneModThree.trap57Residues_pos": "Eq GreedyEgyptianOneModThree.trap57Residues.length 2",
+      "GreedyEgyptianOneModThree.congrMod_pos": "GreedyEgyptianOneModThree.CongrMod 3 10 1",
+      "GreedyEgyptianOneModThree.isLowestTerms_pos": "GreedyEgyptianOneModThree.IsLowestTerms { fst := 6, snd := 34 } 3 17",
+      "GreedyEgyptianOneModThree.isLowestTerms_neg": "Not (GreedyEgyptianOneModThree.IsLowestTerms { fst := 6, snd := 34 } 6 34)",
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous": "Exists fun x => True",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous": "Exists fun c =>   Exists fun k =>     Exists fun p => Exists fun q => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous": "Exists fun c => Exists fun Q => Exists fun x => Exists fun x => True",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous": "Exists fun c => Exists fun Q => Exists fun x => Exists fun x => True",
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers": "∀ (Q : Nat),   Iff (GreedyEgyptianOneModThree.InTrap Q)     (And (GreedyEgyptianOneModThree.CongrMod 2 Q 1)       (And (GreedyEgyptianOneModThree.CongrMod 3 Q 2)         (And (Or (GreedyEgyptianOneModThree.CongrMod 7 Q 0) (GreedyEgyptianOneModThree.CongrMod 7 Q 5))           (Exists fun r =>             And               (List.instMembership.mem                 (List.cons 2                   (List.cons 4                     (List.cons 6                       (List.cons 7                         (List.cons 9                           (List.cons 14                             (List.cons 16 (List.cons 17 (List.cons 19 (List.cons 21 (List.cons 24 List.nil)))))))))))                 r)               (GreedyEgyptianOneModThree.CongrMod 25 Q r)))))",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct": "∀ (c k p q : Nat),   instLTNat.lt 0 c →     instLTNat.lt 0 k →       instLTNat.lt 0 q →         instLTNat.lt (instHMul.hMul c p) q →           instLENat.le (instHMul.hMul k p) q →             And               (∀ (s : Nat → Prod Nat Nat),                 Eq (s 0) { fst := p, snd := q } →                   (∀ (n : Nat), GreedyEgyptianOneModThree.GreedyStep c k (s n) (s (instHAdd.hAdd n 1))) →                     ∀ (n d1 d2 : Nat),                       GreedyEgyptianOneModThree.IsGreedyDenom c k (s n).fst (s n).snd d1 →                         GreedyEgyptianOneModThree.IsGreedyDenom c k (s (instHAdd.hAdd n 1)).fst                             (s (instHAdd.hAdd n 1)).snd d2 →                           instLTNat.lt d1 d2)               (GreedyEgyptianOneModThree.GreedyNeverStops c k p q →                 GreedyEgyptianOneModThree.DistinctGreedyNeverStops c k p q)",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase": "∀ (Q : Nat),   GreedyEgyptianOneModThree.InTrap Q →     Exists fun s =>       And (Eq (s 0) { fst := 1, snd := Q })         (And (∀ (n : Nat), GreedyEgyptianOneModThree.GreedyStep 1 3 (s n) (s (instHAdd.hAdd n 1)))           (∀ (b : Nat),             Exists fun q0 =>               Exists fun q1 =>                 Exists fun q2 =>                   Exists fun q3 =>                     Exists fun q4 =>                       Exists fun q5 =>                         And (GreedyEgyptianOneModThree.InTrap q0)                           (And (GreedyEgyptianOneModThree.IsLowestTerms (s (instHMul.hMul 6 b)) 1 q0)                             (And                               (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 6 b) 1)) 2 q1)                               (And                                 (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 6 b) 2)) 3 q2)                                 (And                                   (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 6 b) 3)) 4                                     q3)                                   (And                                     (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 6 b) 4)) 5                                       q4)                                     (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 6 b) 5)) 6                                       q5))))))))",
+      "GreedyEgyptianOneModThree.inTrap_never_stops": "∀ (Q : Nat),   GreedyEgyptianOneModThree.InTrap Q →     And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 Q)       (GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 Q)",
+      "GreedyEgyptianOneModThree.three_seventeenths_counterexample": "And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 3 17)   (And (GreedyEgyptianOneModThree.GreedyNeverStops 1 3 3 17)     (GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 3 17       (List.cons 7 (List.cons 34 (List.cons 238 List.nil)))))",
+      "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample": "And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 77)   (And (GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 77)     (GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 77 (List.cons 88 (List.cons 616 List.nil))))",
+      "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample": "And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 119)   (And (GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 119)     (GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 119 (List.cons 136 (List.cons 952 List.nil))))",
+      "GreedyEgyptianOneModThree.one_mod_six_never_stops": "And   (∀ (Q : Nat),     GreedyEgyptianOneModThree.InTrap Q →       And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 6 1 Q)         (GreedyEgyptianOneModThree.GreedyNeverStops 1 6 1 Q))   (And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 6 3 17)     (And (GreedyEgyptianOneModThree.GreedyNeverStops 1 6 3 17)       (GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 6 1 77         (List.cons 85 (List.cons 1285 (List.cons 4369 (List.cons 4675 (List.cons 764575 List.nil))))))))",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops": "∀ (Q : Nat),   GreedyEgyptianOneModThree.InTrap57 Q →     And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 5 7 1 Q)       (GreedyEgyptianOneModThree.GreedyNeverStops 5 7 1 Q)",
+      "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample": "And (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 5 7 2 31)   (And (GreedyEgyptianOneModThree.GreedyNeverStops 5 7 2 31)     (GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 5 7 2 31       (List.cons 33         (List.cons 40           (List.cons 152             (List.cons 572 (List.cons 1475 (List.cons 4842 (List.cons 868775 (List.cons 3902652 List.nil))))))))))",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three": "∀ (p q : Nat) (ds : List Nat),   GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 p q ds →     GreedyEgyptianOneModThree.CongrMod 3 (instHMul.hMul ds.length q) p",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase": "∀ (Q : Nat),   GreedyEgyptianOneModThree.InTrap57 Q →     Exists fun s =>       And (Eq (s 0) { fst := 1, snd := Q })         (And (∀ (n : Nat), GreedyEgyptianOneModThree.GreedyStep 5 7 (s n) (s (instHAdd.hAdd n 1)))           (∀ (b : Nat),             Exists fun q0 =>               Exists fun q1 =>                 Exists fun q2 =>                   Exists fun q3 =>                     Exists fun q4 =>                       Exists fun q5 =>                         Exists fun q6 =>                           And (GreedyEgyptianOneModThree.InTrap57 q0)                             (And (GreedyEgyptianOneModThree.IsLowestTerms (s (instHMul.hMul 7 b)) 1 q0)                               (And                                 (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 7 b) 1)) 1 q1)                                 (And                                   (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 7 b) 2)) 3                                     q2)                                   (And                                     (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 7 b) 3)) 7                                       q3)                                     (And                                       (GreedyEgyptianOneModThree.IsLowestTerms (s (instHAdd.hAdd (instHMul.hMul 7 b) 4))                                         1 q4)                                       (And                                         (GreedyEgyptianOneModThree.IsLowestTerms                                           (s (instHAdd.hAdd (instHMul.hMul 7 b) 5)) 3 q5)                                         (GreedyEgyptianOneModThree.IsLowestTerms                                           (s (instHAdd.hAdd (instHMul.hMul 7 b) 6)) 1 q6)))))))))",
+      "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six": "And   (∀ (Q : Nat),     GreedyEgyptianOneModThree.InTrap Q →       Exists fun s =>         Exists fun D =>           And (Eq (s 0) { fst := 1, snd := Q })             (∀ (n : Nat),               And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 (s n).fst (s n).snd (D n))                 (And (GreedyEgyptianOneModThree.IsGreedyDenom 1 6 (s n).fst (s n).snd (D n))                   (And (GreedyEgyptianOneModThree.GreedyStep 1 3 (s n) (s (instHAdd.hAdd n 1)))                     (GreedyEgyptianOneModThree.GreedyStep 1 6 (s n) (s (instHAdd.hAdd n 1)))))))   (Exists fun s =>     Exists fun D =>       And (Eq (s 0) { fst := 3, snd := 17 })         (∀ (n : Nat),           And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 (s n).fst (s n).snd (D n))             (And (GreedyEgyptianOneModThree.IsGreedyDenom 1 6 (s n).fst (s n).snd (D n))               (And (GreedyEgyptianOneModThree.GreedyStep 1 3 (s n) (s (instHAdd.hAdd n 1)))                 (GreedyEgyptianOneModThree.GreedyStep 1 6 (s n) (s (instHAdd.hAdd n 1)))))))",
+      "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step": "And   (∀ (q : Nat),     instLTNat.lt 0 q →       GreedyEgyptianOneModThree.CongrMod 3 q 2 →         And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 1 q (instHAdd.hAdd q 2))           (And             (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 1, snd := q }               { fst := 2, snd := instHMul.hMul q (instHAdd.hAdd q 2) })             (Eq (instHAdd.hAdd (instHMul.hMul q (instHAdd.hAdd q 2)) 1)               (instHMul.hMul (instHAdd.hAdd q 1) (instHAdd.hAdd q 1)))))   (∀ (a q m : Nat),     instLENat.le 2 a →       instLTNat.lt 0 q →         Eq (instHAdd.hAdd q 1) (instHMul.hMul a m) →           GreedyEgyptianOneModThree.CongrMod 3 m 0 →             And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 a q (instHAdd.hAdd m 1))               (And (Eq (instHMul.hMul a (instHAdd.hAdd m 1)) (instHAdd.hAdd q (instHAdd.hAdd a 1)))                 (And                   (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := a, snd := q }                     { fst := instHAdd.hAdd a 1, snd := instHMul.hMul q (instHAdd.hAdd m 1) })                   (Eq (instHAdd.hAdd (instHMul.hMul q (instHAdd.hAdd m 1)) 1) (instHMul.hMul m (instHAdd.hAdd q a))))))",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps": "∀ (c Q : Nat),   instLTNat.lt 0 c →     Eq (instHAdd.hAdd Q 1) (instHMul.hMul 6 c) →       have s := instHMul.hMul c c;       have d1 := instHAdd.hAdd (instHMul.hMul 6 c) 1;       have q1 := instHMul.hMul Q d1;       have d2 := instHAdd.hAdd (instHMul.hMul 18 s) 1;       have q2 := instHMul.hMul q1 d2;       have m3 := instHMul.hMul (instHMul.hMul 6 s) (instHAdd.hAdd (instHMul.hMul 36 s) 1);       have d3 := instHAdd.hAdd m3 1;       have q3 := instHMul.hMul q2 d3;       have m4 :=         instHMul.hMul (instHMul.hMul (instHMul.hMul 3 s) (instHAdd.hAdd (instHMul.hMul 36 s) 1))           (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 324 s) s) (instHMul.hMul 9 s)) 1);       have d4 := instHAdd.hAdd m4 1;       And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 1 Q d1)         (And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 2 q1 d2)           (And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 3 q2 d3)             (And (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 4 q3 d4)               (And (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 1, snd := Q } { fst := 2, snd := q1 })                 (And (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 2, snd := q1 } { fst := 3, snd := q2 })                   (And (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 3, snd := q2 } { fst := 4, snd := q3 })                     (And                       (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 4, snd := q3 }                         { fst := 5, snd := instHMul.hMul q3 d4 })                       (And (Eq (instHAdd.hAdd q1 1) (instHMul.hMul 36 s))                         (And (Eq (instHAdd.hAdd q3 1) (instHMul.hMul 4 m4))                           (And (GreedyEgyptianOneModThree.CongrMod 3 m4 0)                             (And (Eq (instHMul.hMul 4 d4) (instHAdd.hAdd q3 5))                               (And (GreedyEgyptianOneModThree.IsLowestTerms { fst := 2, snd := q1 } 2 q1)                                 (And (GreedyEgyptianOneModThree.IsLowestTerms { fst := 3, snd := q2 } 3 q2)                                   (GreedyEgyptianOneModThree.IsLowestTerms { fst := 4, snd := q3 } 4 q3))))))))))))))",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five": "∀ (c Q : Nat),   instLTNat.lt 0 c →     Eq (instHAdd.hAdd Q 1) (instHMul.hMul 6 c) →       have s := instHMul.hMul c c;       have d1 := instHAdd.hAdd (instHMul.hMul 6 c) 1;       have q1 := instHMul.hMul Q d1;       have d2 := instHAdd.hAdd (instHMul.hMul 18 s) 1;       have q2 := instHMul.hMul q1 d2;       have m3 := instHMul.hMul (instHMul.hMul 6 s) (instHAdd.hAdd (instHMul.hMul 36 s) 1);       have d3 := instHAdd.hAdd m3 1;       have q3 := instHMul.hMul q2 d3;       have m4 :=         instHMul.hMul (instHMul.hMul (instHMul.hMul 3 s) (instHAdd.hAdd (instHMul.hMul 36 s) 1))           (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul (instHMul.hMul 324 s) s) (instHMul.hMul 9 s)) 1);       have d4 := instHAdd.hAdd m4 1;       And (Or (GreedyEgyptianOneModThree.CongrMod 5 m4 0) (GreedyEgyptianOneModThree.CongrMod 5 m4 4))         (And           (Iff (GreedyEgyptianOneModThree.CongrMod 5 m4 4)             (And (GreedyEgyptianOneModThree.CongrMod 5 q3 0) (GreedyEgyptianOneModThree.CongrMod 5 d4 0)))           (Iff (GreedyEgyptianOneModThree.CongrMod 5 m4 0)             (Or (GreedyEgyptianOneModThree.CongrMod 5 c 0)               (Or (GreedyEgyptianOneModThree.CongrMod 5 c 2) (GreedyEgyptianOneModThree.CongrMod 5 c 3)))))",
+      "GreedyEgyptianOneModThree.congrMod_iff_mod_eq": "∀ {n a b : Nat}, Iff (GreedyEgyptianOneModThree.CongrMod n a b) (Eq (instHMod.hMod a n) (instHMod.hMod b n))",
+      "GreedyEgyptianOneModThree.inTrap_iff_mod": "∀ (Q : Nat),   Iff (GreedyEgyptianOneModThree.InTrap Q)     (List.instMembership.mem GreedyEgyptianOneModThree.trapResidues (instHMod.hMod Q 1050))",
+      "GreedyEgyptianOneModThree.inTrap_iff_mods": "∀ (Q : Nat),   Iff (GreedyEgyptianOneModThree.InTrap Q)     (And (Eq (instHMod.hMod Q 2) 1)       (And (Eq (instHMod.hMod Q 3) 2)         (And (Or (Eq (instHMod.hMod Q 7) 0) (Eq (instHMod.hMod Q 7) 5))           (List.instMembership.mem GreedyEgyptianOneModThree.s5Residues (instHMod.hMod Q 25)))))",
+      "GreedyEgyptianOneModThree.inTrap_ge_77": "∀ {Q : Nat}, GreedyEgyptianOneModThree.InTrap Q → instLENat.le 77 Q",
+      "GreedyEgyptianOneModThree.inProg_of_mod": "∀ {c k d : Nat}, Eq (instHMod.hMod d k) c → GreedyEgyptianOneModThree.InProg c k d",
+      "GreedyEgyptianOneModThree.isGreedyDenom_of_bounds": "∀ {c k p q d : Nat},   instLTNat.lt 0 q →     GreedyEgyptianOneModThree.InProg c k d →       instLENat.le q (instHMul.hMul p d) →         instLTNat.lt (instHMul.hMul p d) (instHAdd.hAdd q (instHMul.hMul p k)) →           GreedyEgyptianOneModThree.IsGreedyDenom c k p q d",
+      "GreedyEgyptianOneModThree.greedyStep_of_div": "∀ {c k p q d g p' q' : Nat},   instLTNat.lt 0 q →     instLTNat.lt 0 q' →       GreedyEgyptianOneModThree.IsGreedyDenom c k p q d →         Eq (instHMul.hMul p d) (instHAdd.hAdd q (instHMul.hMul g p')) →           Eq (instHMul.hMul q d) (instHMul.hMul g q') →             GreedyEgyptianOneModThree.GreedyStep c k { fst := p, snd := q } { fst := p', snd := q' }",
+      "GreedyEgyptianOneModThree.greedy_step_shrink": "∀ {c k p q d p' q' : Nat},   instLTNat.lt 0 k →     instLTNat.lt 0 q →       instLTNat.lt 0 q' →         instLTNat.lt (instHMul.hMul c p) q →           instLENat.le (instHMul.hMul k p) q →             GreedyEgyptianOneModThree.IsGreedyDenom c k p q d →               Eq (instHAdd.hAdd (instHMul.hMul p' (instHMul.hMul q d)) (instHMul.hMul q q'))                   (instHMul.hMul (instHMul.hMul p d) q') →                 And (instLENat.le (instHAdd.hAdd c k) d)                   (And (instLTNat.lt (instHMul.hMul p' d) q')                     (And (instLTNat.lt (instHMul.hMul c p') q') (instLENat.le (instHMul.hMul k p') q')))",
+      "GreedyEgyptianOneModThree.not_mem_range_map_of_strict_mono": "∀ {D : Nat → Nat},   (∀ (n : Nat), instLTNat.lt (D n) (D (instHAdd.hAdd n 1))) →     ∀ (n : Nat), Not (List.instMembership.mem (List.map D (List.range n)) (D n))",
+      "GreedyEgyptianOneModThree.sixStep_of_inTrap": "∀ {Q : Nat}, GreedyEgyptianOneModThree.InTrap Q → GreedyEgyptianOneModThree.SixStepData Q",
+      "GreedyEgyptianOneModThree.trapBlockQ_inTrap": "∀ {Q : Nat},   GreedyEgyptianOneModThree.InTrap Q →     ∀ (b : Nat), GreedyEgyptianOneModThree.InTrap (GreedyEgyptianOneModThree.trapBlockQ Q b)",
+      "GreedyEgyptianOneModThree.trapOrbit_step_3": "∀ {Q : Nat},   GreedyEgyptianOneModThree.InTrap Q →     ∀ (n : Nat),       GreedyEgyptianOneModThree.GreedyStep 1 3 (GreedyEgyptianOneModThree.trapOrbit Q n)         (GreedyEgyptianOneModThree.trapOrbit Q (instHAdd.hAdd n 1))",
+      "GreedyEgyptianOneModThree.trapOrbit_step_6": "∀ {Q : Nat},   GreedyEgyptianOneModThree.InTrap Q →     ∀ (n : Nat),       GreedyEgyptianOneModThree.GreedyStep 1 6 (GreedyEgyptianOneModThree.trapOrbit Q n)         (GreedyEgyptianOneModThree.trapOrbit Q (instHAdd.hAdd n 1))",
+      "GreedyEgyptianOneModThree.inTrap57_iff_mod": "∀ (Q : Nat),   Iff (GreedyEgyptianOneModThree.InTrap57 Q)     (List.instMembership.mem GreedyEgyptianOneModThree.trap57Residues (instHMod.hMod Q 5439))",
+      "GreedyEgyptianOneModThree.inTrap57_iff_mods": "∀ (Q : Nat),   Iff (GreedyEgyptianOneModThree.InTrap57 Q)     (And (Eq (instHMod.hMod Q 3) 1)       (And (Eq (instHMod.hMod Q 49) 11) (Or (Eq (instHMod.hMod Q 37) 0) (Eq (instHMod.hMod Q 37) 36))))",
+      "GreedyEgyptianOneModThree.inTrap57_ge_5254": "∀ {Q : Nat}, GreedyEgyptianOneModThree.InTrap57 Q → instLENat.le 5254 Q",
+      "GreedyEgyptianOneModThree.step1_57_of_inTrap57": "∀ {Q : Nat},   GreedyEgyptianOneModThree.InTrap57 Q →     And       (GreedyEgyptianOneModThree.GreedyStep 5 7 { fst := 1, snd := Q }         { fst := 1, snd := GreedyEgyptianOneModThree.f1Q Q })       (GreedyEgyptianOneModThree.InMid57 (GreedyEgyptianOneModThree.f1Q Q))",
+      "GreedyEgyptianOneModThree.steps2_to_7_of_inMid57": "∀ {Q1 : Nat}, GreedyEgyptianOneModThree.InMid57 Q1 → GreedyEgyptianOneModThree.Mid57Data Q1",
+      "GreedyEgyptianOneModThree.trap57BlockQ_inTrap57": "∀ {Q : Nat},   GreedyEgyptianOneModThree.InTrap57 Q →     ∀ (b : Nat), GreedyEgyptianOneModThree.InTrap57 (GreedyEgyptianOneModThree.trap57BlockQ Q b)",
+      "GreedyEgyptianOneModThree.trap57Orbit_step": "∀ {Q : Nat},   GreedyEgyptianOneModThree.InTrap57 Q →     ∀ (n : Nat),       GreedyEgyptianOneModThree.GreedyStep 5 7 (GreedyEgyptianOneModThree.trap57Orbit Q n)         (GreedyEgyptianOneModThree.trap57Orbit Q (instHAdd.hAdd n 1))",
+      "GreedyEgyptianOneModThree.inMid57_greedy_never_stops": "∀ {Q1 : Nat}, GreedyEgyptianOneModThree.InMid57 Q1 → GreedyEgyptianOneModThree.GreedyNeverStops 5 7 1 Q1",
+      "GreedyEgyptianOneModThree.inProg_neg": "Not (GreedyEgyptianOneModThree.InProg 1 3 6)",
+      "GreedyEgyptianOneModThree.isGreedyDenom_pos": "GreedyEgyptianOneModThree.IsGreedyDenom 1 3 3 17 7",
+      "GreedyEgyptianOneModThree.isGreedyDenom_neg": "Not (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 3 17 10)",
+      "GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg": "Not (GreedyEgyptianOneModThree.IsGreedyDenom 1 3 1 0 1)",
+      "GreedyEgyptianOneModThree.greedyStep_pos": "GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 1, snd := 5 } { fst := 2, snd := 35 }",
+      "GreedyEgyptianOneModThree.greedyStep_neg": "Not (GreedyEgyptianOneModThree.GreedyStep 1 3 { fst := 0, snd := 5 } { fst := 0, snd := 5 })",
+      "GreedyEgyptianOneModThree.greedyNeverStops_pos": "GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 77",
+      "GreedyEgyptianOneModThree.greedyNeverStops_neg": "Not (GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 4)",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos": "GreedyEgyptianOneModThree.IsDistinctGreedyDenom 1 3 (List.cons 4 List.nil) 1 4 7",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg": "Not (GreedyEgyptianOneModThree.IsDistinctGreedyDenom 1 3 (List.cons 4 List.nil) 1 4 4)",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg": "Not (GreedyEgyptianOneModThree.IsDistinctGreedyDenom 1 3 List.nil 1 0 1)",
+      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 77",
+      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg": "Not (GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 4)",
+      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos": "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 3 17 (List.cons 7 (List.cons 34 (List.cons 238 List.nil)))",
+      "GreedyEgyptianOneModThree.trapResidues_neg": "Not (List.instMembership.mem GreedyEgyptianOneModThree.trapResidues 17)",
+      "GreedyEgyptianOneModThree.inTrap_pos": "GreedyEgyptianOneModThree.InTrap 77",
+      "GreedyEgyptianOneModThree.inTrap_neg": "Not (GreedyEgyptianOneModThree.InTrap 17)",
+      "GreedyEgyptianOneModThree.trap57Residues_neg": "Not (List.instMembership.mem GreedyEgyptianOneModThree.trap57Residues 31)",
+      "GreedyEgyptianOneModThree.inTrap57_pos": "GreedyEgyptianOneModThree.InTrap57 5254",
+      "GreedyEgyptianOneModThree.inTrap57_neg": "Not (GreedyEgyptianOneModThree.InTrap57 31)",
+      "GreedyEgyptianOneModThree.congrMod_neg": "Not (GreedyEgyptianOneModThree.CongrMod 3 10 2)",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous": "Exists fun Q => Exists fun x => True",
+      "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous": "Exists fun Q => Exists fun x => True",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous": "Exists fun Q => Exists fun x => True",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous": "Exists fun p => Exists fun q => Exists fun ds => Exists fun x => True",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous": "Exists fun Q => Exists fun x => True"
+    },
+    "trusted_definition_surface": [
+      "GreedyEgyptianOneModThree.CongrMod (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.DistinctGreedyNeverStops (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.GreedyNeverStops (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.GreedyStep (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.InMid57 (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.InProg (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.InTrap (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.InTrap57 (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.IsDistinctGreedyDenom (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.IsGreedyDenom (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.IsLowestTerms (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.Mid57Data (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.SixStepData (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.f1D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f1Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f2D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f2Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f3D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f3M (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f3Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f4D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f4M (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f4Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f5D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f5Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f6D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f6M (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f6Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f7D (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.f7Q (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.nextTrapQ (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.s5Residues (GreedyEgyptianOneModThree.Core)",
+      "GreedyEgyptianOneModThree.step1D (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step1Q (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step2D (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step2M (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step2Q (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step3D (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step3M (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step3Q (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step4D (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step4M (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step4Q (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step5D (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step5M (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step5Q (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step6D (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step6M (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.step6Q (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.trap57BlockQ (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.trap57BlockQ._f (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.trap57Orbit (GreedyEgyptianOneModThree.FiveModSeven)",
+      "GreedyEgyptianOneModThree.trap57Residues (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.trapBlockQ (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.trapBlockQ._f (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.trapOrbit (GreedyEgyptianOneModThree.OneModThree)",
+      "GreedyEgyptianOneModThree.trapResidues (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.unitSum (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.unitSum._f (GreedyEgyptianOneModThree.Defs)",
+      "GreedyEgyptianOneModThree.unitSum.match_1 (GreedyEgyptianOneModThree.Defs)",
+      "_private.GreedyEgyptianOneModThree.FiveModSeven.0.GreedyEgyptianOneModThree.trap57BlockQ.match_1 (GreedyEgyptianOneModThree.FiveModSeven)",
+      "_private.GreedyEgyptianOneModThree.FiveModSeven.0.GreedyEgyptianOneModThree.trap57Orbit.match_1 (GreedyEgyptianOneModThree.FiveModSeven)",
+      "_private.GreedyEgyptianOneModThree.OneModThree.0.GreedyEgyptianOneModThree.trapBlockQ.match_1 (GreedyEgyptianOneModThree.OneModThree)",
+      "_private.GreedyEgyptianOneModThree.OneModThree.0.GreedyEgyptianOneModThree.trapOrbit.match_1 (GreedyEgyptianOneModThree.OneModThree)"
+    ],
+    "custom_definition_count": 65,
+    "spec_comparator_checked": 32,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers": "∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap Q ↔ GreedyEgyptianOneModThree.CongrMod 2 Q 1 ∧ GreedyEgyptianOneModThree.CongrMod 3 Q 2 ∧ (GreedyEgyptianOneModThree.CongrMod 7 Q 0 ∨ GreedyEgyptianOneModThree.CongrMod 7 Q 5) ∧ ∃ (r : Nat), r ∈ [2, 4, 6, 7, 9, 14, 16, 17, 19, 21, 24] ∧ GreedyEgyptianOneModThree.CongrMod 25 Q r",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct": "∀ (c k p q : Nat), 0 < c → 0 < k → 0 < q → c * p < q → k * p ≤ q → (∀ (s : Nat → Nat × Nat), s 0 = (p, q) → (∀ (n : Nat), GreedyEgyptianOneModThree.GreedyStep c k (s n) (s (n + 1))) → ∀ (n d1 d2 : Nat), GreedyEgyptianOneModThree.IsGreedyDenom c k (s n).fst (s n).snd d1 → GreedyEgyptianOneModThree.IsGreedyDenom c k (s (n + 1)).fst (s (n + 1)).snd d2 → d1 < d2) ∧ (GreedyEgyptianOneModThree.GreedyNeverStops c k p q → GreedyEgyptianOneModThree.DistinctGreedyNeverStops c k p q)",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase": "∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap Q → ∃ (s : Nat → Nat × Nat), s 0 = (1, Q) ∧ (∀ (n : Nat), GreedyEgyptianOneModThree.GreedyStep 1 3 (s n) (s (n + 1))) ∧ ∀ (b : Nat), ∃ (q0 : Nat), ∃ (q1 : Nat), ∃ (q2 : Nat), ∃ (q3 : Nat), ∃ (q4 : Nat), ∃ (q5 : Nat), GreedyEgyptianOneModThree.InTrap q0 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (6 * b)) 1 q0 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (6 * b + 1)) 2 q1 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (6 * b + 2)) 3 q2 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (6 * b + 3)) 4 q3 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (6 * b + 4)) 5 q4 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (6 * b + 5)) 6 q5",
+      "GreedyEgyptianOneModThree.inTrap_never_stops": "∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap Q → GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 Q ∧ GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 Q",
+      "GreedyEgyptianOneModThree.three_seventeenths_counterexample": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 3 17 ∧ GreedyEgyptianOneModThree.GreedyNeverStops 1 3 3 17 ∧ GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 3 17 [7, 34, 238]",
+      "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 77 ∧ GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 77 ∧ GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 77 [88, 616]",
+      "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 119 ∧ GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 119 ∧ GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 119 [136, 952]",
+      "GreedyEgyptianOneModThree.one_mod_six_never_stops": "(∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap Q → GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 6 1 Q ∧ GreedyEgyptianOneModThree.GreedyNeverStops 1 6 1 Q) ∧ GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 6 3 17 ∧ GreedyEgyptianOneModThree.GreedyNeverStops 1 6 3 17 ∧ GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 6 1 77 [85, 1285, 4369, 4675, 764575]",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops": "∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap57 Q → GreedyEgyptianOneModThree.DistinctGreedyNeverStops 5 7 1 Q ∧ GreedyEgyptianOneModThree.GreedyNeverStops 5 7 1 Q",
+      "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops 5 7 2 31 ∧ GreedyEgyptianOneModThree.GreedyNeverStops 5 7 2 31 ∧ GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 5 7 2 31 [33, 40, 152, 572, 1475, 4842, 868775, 3902652]",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three": "∀ (p q : Nat) (ds : List Nat), GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 p q ds → GreedyEgyptianOneModThree.CongrMod 3 (ds.length * q) p",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase": "∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap57 Q → ∃ (s : Nat → Nat × Nat), s 0 = (1, Q) ∧ (∀ (n : Nat), GreedyEgyptianOneModThree.GreedyStep 5 7 (s n) (s (n + 1))) ∧ ∀ (b : Nat), ∃ (q0 : Nat), ∃ (q1 : Nat), ∃ (q2 : Nat), ∃ (q3 : Nat), ∃ (q4 : Nat), ∃ (q5 : Nat), ∃ (q6 : Nat), GreedyEgyptianOneModThree.InTrap57 q0 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b)) 1 q0 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b + 1)) 1 q1 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b + 2)) 3 q2 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b + 3)) 7 q3 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b + 4)) 1 q4 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b + 5)) 3 q5 ∧ GreedyEgyptianOneModThree.IsLowestTerms (s (7 * b + 6)) 1 q6",
+      "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six": "(∀ (Q : Nat), GreedyEgyptianOneModThree.InTrap Q → ∃ (s : Nat → Nat × Nat), ∃ (D : Nat → Nat), s 0 = (1, Q) ∧ ∀ (n : Nat), GreedyEgyptianOneModThree.IsGreedyDenom 1 3 (s n).fst (s n).snd (D n) ∧ GreedyEgyptianOneModThree.IsGreedyDenom 1 6 (s n).fst (s n).snd (D n) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (s n) (s (n + 1)) ∧ GreedyEgyptianOneModThree.GreedyStep 1 6 (s n) (s (n + 1))) ∧ ∃ (s : Nat → Nat × Nat), ∃ (D : Nat → Nat), s 0 = (3, 17) ∧ ∀ (n : Nat), GreedyEgyptianOneModThree.IsGreedyDenom 1 3 (s n).fst (s n).snd (D n) ∧ GreedyEgyptianOneModThree.IsGreedyDenom 1 6 (s n).fst (s n).snd (D n) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (s n) (s (n + 1)) ∧ GreedyEgyptianOneModThree.GreedyStep 1 6 (s n) (s (n + 1))",
+      "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step": "(∀ (q : Nat), 0 < q → GreedyEgyptianOneModThree.CongrMod 3 q 2 → GreedyEgyptianOneModThree.IsGreedyDenom 1 3 1 q (q + 2) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (1, q) (2, q * (q + 2)) ∧ q * (q + 2) + 1 = (q + 1) * (q + 1)) ∧ ∀ (a q m : Nat), 2 ≤ a → 0 < q → q + 1 = a * m → GreedyEgyptianOneModThree.CongrMod 3 m 0 → GreedyEgyptianOneModThree.IsGreedyDenom 1 3 a q (m + 1) ∧ a * (m + 1) = q + (a + 1) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (a, q) (a + 1, q * (m + 1)) ∧ q * (m + 1) + 1 = m * (q + a)",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps": "∀ (c Q : Nat),\n  0 < c →\n    Q + 1 = 6 * c →\n      have s := c * c;\n      have d1 := 6 * c + 1;\n      have q1 := Q * d1;\n      have d2 := 18 * s + 1;\n      have q2 := q1 * d2;\n      have m3 := 6 * s * (36 * s + 1);\n      have d3 := m3 + 1;\n      have q3 := q2 * d3;\n      have m4 := 3 * s * (36 * s + 1) * (324 * s * s + 9 * s + 1);\n      have d4 := m4 + 1;\n      GreedyEgyptianOneModThree.IsGreedyDenom 1 3 1 Q d1 ∧ GreedyEgyptianOneModThree.IsGreedyDenom 1 3 2 q1 d2 ∧ GreedyEgyptianOneModThree.IsGreedyDenom 1 3 3 q2 d3 ∧ GreedyEgyptianOneModThree.IsGreedyDenom 1 3 4 q3 d4 ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (1, Q) (2, q1) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (2, q1) (3, q2) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (3, q2) (4, q3) ∧ GreedyEgyptianOneModThree.GreedyStep 1 3 (4, q3) (5, q3 * d4) ∧ q1 + 1 = 36 * s ∧ q3 + 1 = 4 * m4 ∧ GreedyEgyptianOneModThree.CongrMod 3 m4 0 ∧ 4 * d4 = q3 + 5 ∧ GreedyEgyptianOneModThree.IsLowestTerms (2, q1) 2 q1 ∧ GreedyEgyptianOneModThree.IsLowestTerms (3, q2) 3 q2 ∧ GreedyEgyptianOneModThree.IsLowestTerms (4, q3) 4 q3",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five": "∀ (c Q : Nat),\n  0 < c →\n    Q + 1 = 6 * c →\n      have s := c * c;\n      have d1 := 6 * c + 1;\n      have q1 := Q * d1;\n      have d2 := 18 * s + 1;\n      have q2 := q1 * d2;\n      have m3 := 6 * s * (36 * s + 1);\n      have d3 := m3 + 1;\n      have q3 := q2 * d3;\n      have m4 := 3 * s * (36 * s + 1) * (324 * s * s + 9 * s + 1);\n      have d4 := m4 + 1;\n      (GreedyEgyptianOneModThree.CongrMod 5 m4 0 ∨ GreedyEgyptianOneModThree.CongrMod 5 m4 4) ∧ (GreedyEgyptianOneModThree.CongrMod 5 m4 4 ↔ GreedyEgyptianOneModThree.CongrMod 5 q3 0 ∧ GreedyEgyptianOneModThree.CongrMod 5 d4 0) ∧ (GreedyEgyptianOneModThree.CongrMod 5 m4 0 ↔ GreedyEgyptianOneModThree.CongrMod 5 c 0 ∨ GreedyEgyptianOneModThree.CongrMod 5 c 2 ∨ GreedyEgyptianOneModThree.CongrMod 5 c 3)"
+    },
+    "statement_sha256": {
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers": "454e427117f387f9d84b07200ad1268e15b4d20ae603040504b593b53b266461",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct": "bd5edd5a34abd3ca5af3522b93a750b72bc390a1b3a323c1ff6b3ab66909f787",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase": "990647e857b0cae7ba5873c37791339e241bba3ab6adcfcd798753d788be5159",
+      "GreedyEgyptianOneModThree.inTrap_never_stops": "a81924bcd1f7e4cf5e4bb8a5641acb884adb17824d290c9c69dda02c6c63b6e1",
+      "GreedyEgyptianOneModThree.three_seventeenths_counterexample": "46f8a0eca13a2790f7cce99a80518ca38014a49552201790470b107d200a58bc",
+      "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample": "8bea50997c50fe47e6f6195a5cc9b5ca1ff42f1c61b85385d147f58bef6f38a2",
+      "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample": "a1d30ae57b8f2356816c653049e8b247bcbffebac384205a5149e75910211794",
+      "GreedyEgyptianOneModThree.one_mod_six_never_stops": "0302c7d17a560666c41130f4c53a63cf2830223f148e4a21f85993c38ad5690f",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops": "c3ad0dd3d37399b1c4f86488ff327456ef21cd98c84ba99d359252377dc03019",
+      "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample": "40f2d90743e9f2f42055da5f0c17661bff0ed46f57114d2be2a3be2a577af665",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three": "fecf22d6f37c01b4f276336fdea191189f780cbebb7e511572ed848894901d5b",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase": "3ab8a7e81b830ee25765e00c47bc85c5d411aa076385c9ba3d55623701e1efec",
+      "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six": "2cd980e40e6c8bbe6d8cebb55ec791a706be73acdb6e7d3ed21572049bb369fb",
+      "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step": "91a994ffb4e0431a39e31ef7418e7c9839ae548baaf502aedc9a0af6f8b01f92",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps": "52a3e15008d111957f869411168a9470d3c4cc7bdc184d5ce1da2895d87f8c53",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five": "c0ca6b54a7cff06a948c4931a7a1ee9772ce167ff8d02243aa66390641c6935f"
+    },
+    "binders": {
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers": 1,
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct": 9,
+      "GreedyEgyptianOneModThree.trap_six_step_staircase": 2,
+      "GreedyEgyptianOneModThree.inTrap_never_stops": 2,
+      "GreedyEgyptianOneModThree.three_seventeenths_counterexample": 0,
+      "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample": 0,
+      "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample": 0,
+      "GreedyEgyptianOneModThree.one_mod_six_never_stops": 0,
+      "GreedyEgyptianOneModThree.inTrap57_never_stops": 2,
+      "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample": 0,
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three": 4,
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase": 2,
+      "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six": 0,
+      "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step": 0,
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps": 4,
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five": 4
+    },
+    "nonvacuity": {
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers": "∃ (Q : Nat), True",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct": "∃ (c : Nat), ∃ (k : Nat), ∃ (p : Nat), ∃ (q : Nat), ∃ (hc : 0 < c), ∃ (hk : 0 < k), ∃ (hq : 0 < q), ∃ (hcp : c * p < q), ∃ (hkp : k * p ≤ q), True",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase": "∃ (Q : Nat), ∃ (hQ : GreedyEgyptianOneModThree.InTrap Q), True",
+      "GreedyEgyptianOneModThree.inTrap_never_stops": "∃ (Q : Nat), ∃ (hQ : GreedyEgyptianOneModThree.InTrap Q), True",
+      "GreedyEgyptianOneModThree.three_seventeenths_counterexample": "True",
+      "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample": "True",
+      "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample": "True",
+      "GreedyEgyptianOneModThree.one_mod_six_never_stops": "True",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops": "∃ (Q : Nat), ∃ (hQ : GreedyEgyptianOneModThree.InTrap57 Q), True",
+      "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample": "True",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three": "∃ (p : Nat), ∃ (q : Nat), ∃ (ds : List Nat), ∃ (h : GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 p q ds), True",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase": "∃ (Q : Nat), ∃ (hQ : GreedyEgyptianOneModThree.InTrap57 Q), True",
+      "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six": "True",
+      "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step": "True",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps": "∃ (c : Nat), ∃ (Q : Nat), ∃ (hc : 0 < c), ∃ (hQ : Q + 1 = 6 * c), True",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five": "∃ (c : Nat), ∃ (Q : Nat), ∃ (hc : 0 < c), ∃ (hQ : Q + 1 = 6 * c), True"
+    },
+    "witnesses": {
+      "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six": [],
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct": [
+        "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step": [],
+      "GreedyEgyptianOneModThree.inTrap57_never_stops": [
+        "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
+        "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers": [
+        "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.inTrap_never_stops": [
+        "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
+        "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.one_mod_six_never_stops": [],
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps": [
+        "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
+        "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five": [
+        "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
+        "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample": [],
+      "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample": [],
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three": [
+        "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.three_seventeenths_counterexample": [],
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase": [
+        "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
+        "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.trap_six_step_staircase": [
+        "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
+        "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous"
+      ],
+      "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample": []
+    },
+    "surface": [
+      "GreedyEgyptianOneModThree.CongrMod",
+      "GreedyEgyptianOneModThree.InTrap",
+      "GreedyEgyptianOneModThree.trapResidues",
+      "GreedyEgyptianOneModThree.DistinctGreedyNeverStops",
+      "GreedyEgyptianOneModThree.IsDistinctGreedyDenom",
+      "GreedyEgyptianOneModThree.InProg",
+      "GreedyEgyptianOneModThree.GreedyNeverStops",
+      "GreedyEgyptianOneModThree.GreedyStep",
+      "GreedyEgyptianOneModThree.IsGreedyDenom",
+      "GreedyEgyptianOneModThree.IsLowestTerms",
+      "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum",
+      "GreedyEgyptianOneModThree.unitSum",
+      "GreedyEgyptianOneModThree.InTrap57",
+      "GreedyEgyptianOneModThree.trap57Residues"
+    ],
+    "domain_model_surface": [
+      "GreedyEgyptianOneModThree.CongrMod",
+      "GreedyEgyptianOneModThree.InTrap",
+      "GreedyEgyptianOneModThree.trapResidues",
+      "GreedyEgyptianOneModThree.DistinctGreedyNeverStops",
+      "GreedyEgyptianOneModThree.IsDistinctGreedyDenom",
+      "GreedyEgyptianOneModThree.InProg",
+      "GreedyEgyptianOneModThree.GreedyNeverStops",
+      "GreedyEgyptianOneModThree.GreedyStep",
+      "GreedyEgyptianOneModThree.IsGreedyDenom",
+      "GreedyEgyptianOneModThree.IsLowestTerms",
+      "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum",
+      "GreedyEgyptianOneModThree.unitSum",
+      "GreedyEgyptianOneModThree.InTrap57",
+      "GreedyEgyptianOneModThree.trap57Residues"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.unitSum"
+        ],
+        "name": "GreedyEgyptianOneModThree.unitSum_zero_entry",
+        "statement": "(GreedyEgyptianOneModThree.unitSum [0]).snd = 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum"
+        ],
+        "name": "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg",
+        "statement": "¬GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 2 [4, 4]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.trap57Residues"
+        ],
+        "name": "GreedyEgyptianOneModThree.trap57Residues_neg",
+        "statement": "¬31 ∈ GreedyEgyptianOneModThree.trap57Residues"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap"
+        ],
+        "name": "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
+        "statement": "∃ (Q : Nat), ∃ (x : GreedyEgyptianOneModThree.InTrap Q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsGreedyDenom"
+        ],
+        "name": "GreedyEgyptianOneModThree.isGreedyDenom_pos",
+        "statement": "GreedyEgyptianOneModThree.IsGreedyDenom 1 3 3 17 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous",
+        "statement": "∃ (x : Nat), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum"
+        ],
+        "name": "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous",
+        "statement": "∃ (p : Nat), ∃ (q : Nat), ∃ (ds : List Nat), ∃ (x : GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 p q ds), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.trap57Residues"
+        ],
+        "name": "GreedyEgyptianOneModThree.trap57Residues_pos",
+        "statement": "GreedyEgyptianOneModThree.trap57Residues.length = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.CongrMod"
+        ],
+        "name": "GreedyEgyptianOneModThree.congrMod_pos",
+        "statement": "GreedyEgyptianOneModThree.CongrMod 3 10 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InProg"
+        ],
+        "name": "GreedyEgyptianOneModThree.inProg_pos",
+        "statement": "GreedyEgyptianOneModThree.InProg 1 3 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.CongrMod"
+        ],
+        "name": "GreedyEgyptianOneModThree.congrMod_neg",
+        "statement": "¬GreedyEgyptianOneModThree.CongrMod 3 10 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous",
+        "statement": "∃ (c : Nat), ∃ (k : Nat), ∃ (p : Nat), ∃ (q : Nat), ∃ (x : 0 < c), ∃ (x : 0 < k), ∃ (x : 0 < q), ∃ (x : c * p < q), ∃ (x : k * p ≤ q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.trapResidues"
+        ],
+        "name": "GreedyEgyptianOneModThree.trapResidues_neg",
+        "statement": "¬17 ∈ GreedyEgyptianOneModThree.trapResidues"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.DistinctGreedyNeverStops"
+        ],
+        "name": "GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg",
+        "statement": "¬GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 4"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum"
+        ],
+        "name": "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos",
+        "statement": "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 3 17 [7, 34, 238]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsDistinctGreedyDenom"
+        ],
+        "name": "GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos",
+        "statement": "GreedyEgyptianOneModThree.IsDistinctGreedyDenom 1 3 [4] 1 4 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous",
+        "statement": "∃ (c : Nat), ∃ (Q : Nat), ∃ (x : 0 < c), ∃ (x : Q + 1 = 6 * c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.GreedyStep"
+        ],
+        "name": "GreedyEgyptianOneModThree.greedyStep_pos",
+        "statement": "GreedyEgyptianOneModThree.GreedyStep 1 3 (1, 5) (2, 35)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap"
+        ],
+        "name": "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous",
+        "statement": "∃ (Q : Nat), ∃ (x : GreedyEgyptianOneModThree.InTrap Q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.GreedyNeverStops"
+        ],
+        "name": "GreedyEgyptianOneModThree.greedyNeverStops_pos",
+        "statement": "GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 77"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap"
+        ],
+        "name": "GreedyEgyptianOneModThree.inTrap_pos",
+        "statement": "GreedyEgyptianOneModThree.InTrap 77"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.DistinctGreedyNeverStops"
+        ],
+        "name": "GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos",
+        "statement": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 77"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.GreedyStep"
+        ],
+        "name": "GreedyEgyptianOneModThree.greedyStep_neg",
+        "statement": "¬GreedyEgyptianOneModThree.GreedyStep 1 3 (0, 5) (0, 5)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap57"
+        ],
+        "name": "GreedyEgyptianOneModThree.inTrap57_pos",
+        "statement": "GreedyEgyptianOneModThree.InTrap57 5254"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsDistinctGreedyDenom"
+        ],
+        "name": "GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg",
+        "statement": "¬GreedyEgyptianOneModThree.IsDistinctGreedyDenom 1 3 [4] 1 4 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap57"
+        ],
+        "name": "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous",
+        "statement": "∃ (Q : Nat), ∃ (x : GreedyEgyptianOneModThree.InTrap57 Q), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsDistinctGreedyDenom"
+        ],
+        "name": "GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg",
+        "statement": "¬GreedyEgyptianOneModThree.IsDistinctGreedyDenom 1 3 [] 1 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap57"
+        ],
+        "name": "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
+        "statement": "∃ (Q : Nat), ∃ (x : GreedyEgyptianOneModThree.InTrap57 Q), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.unitSum"
+        ],
+        "name": "GreedyEgyptianOneModThree.unitSum_pos",
+        "statement": "GreedyEgyptianOneModThree.unitSum [7, 34, 238] = (9996, 56644)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
+        "statement": "∃ (c : Nat), ∃ (Q : Nat), ∃ (x : 0 < c), ∃ (x : Q + 1 = 6 * c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap57"
+        ],
+        "name": "GreedyEgyptianOneModThree.inTrap57_neg",
+        "statement": "¬GreedyEgyptianOneModThree.InTrap57 31"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InProg"
+        ],
+        "name": "GreedyEgyptianOneModThree.inProg_neg",
+        "statement": "¬GreedyEgyptianOneModThree.InProg 1 3 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.InTrap"
+        ],
+        "name": "GreedyEgyptianOneModThree.inTrap_neg",
+        "statement": "¬GreedyEgyptianOneModThree.InTrap 17"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.unitSum"
+        ],
+        "name": "GreedyEgyptianOneModThree.unitSum_neg",
+        "statement": "GreedyEgyptianOneModThree.unitSum [7, 34] ≠ (1, 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsGreedyDenom"
+        ],
+        "name": "GreedyEgyptianOneModThree.isGreedyDenom_neg",
+        "statement": "¬GreedyEgyptianOneModThree.IsGreedyDenom 1 3 3 17 10"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.trapResidues"
+        ],
+        "name": "GreedyEgyptianOneModThree.trapResidues_pos",
+        "statement": "GreedyEgyptianOneModThree.trapResidues.length = 22"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsLowestTerms"
+        ],
+        "name": "GreedyEgyptianOneModThree.isLowestTerms_pos",
+        "statement": "GreedyEgyptianOneModThree.IsLowestTerms (6, 34) 3 17"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsLowestTerms"
+        ],
+        "name": "GreedyEgyptianOneModThree.isLowestTerms_neg",
+        "statement": "¬GreedyEgyptianOneModThree.IsLowestTerms (6, 34) 6 34"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.IsGreedyDenom"
+        ],
+        "name": "GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg",
+        "statement": "¬GreedyEgyptianOneModThree.IsGreedyDenom 1 3 1 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GreedyEgyptianOneModThree.GreedyNeverStops"
+        ],
+        "name": "GreedyEgyptianOneModThree.greedyNeverStops_neg",
+        "statement": "¬GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 4"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "GreedyEgyptianOneModThree.congrMod_pos",
+        "GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos",
+        "GreedyEgyptianOneModThree.greedyNeverStops_pos",
+        "GreedyEgyptianOneModThree.greedyStep_pos",
+        "GreedyEgyptianOneModThree.inProg_pos",
+        "GreedyEgyptianOneModThree.inTrap57_pos",
+        "GreedyEgyptianOneModThree.inTrap_pos",
+        "GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos",
+        "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos",
+        "GreedyEgyptianOneModThree.isGreedyDenom_pos",
+        "GreedyEgyptianOneModThree.isLowestTerms_pos",
+        "GreedyEgyptianOneModThree.trap57Residues_pos",
+        "GreedyEgyptianOneModThree.trapResidues_pos",
+        "GreedyEgyptianOneModThree.unitSum_pos",
+        "GreedyEgyptianOneModThree.unitSum_zero_entry"
+      ],
+      "negative": [
+        "GreedyEgyptianOneModThree.congrMod_neg",
+        "GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg",
+        "GreedyEgyptianOneModThree.greedyNeverStops_neg",
+        "GreedyEgyptianOneModThree.greedyStep_neg",
+        "GreedyEgyptianOneModThree.inProg_neg",
+        "GreedyEgyptianOneModThree.inTrap57_neg",
+        "GreedyEgyptianOneModThree.inTrap_neg",
+        "GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg",
+        "GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg",
+        "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg",
+        "GreedyEgyptianOneModThree.isGreedyDenom_neg",
+        "GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg",
+        "GreedyEgyptianOneModThree.isLowestTerms_neg",
+        "GreedyEgyptianOneModThree.trap57Residues_neg",
+        "GreedyEgyptianOneModThree.trapResidues_neg",
+        "GreedyEgyptianOneModThree.unitSum_neg"
+      ]
+    }
+  },
+  "target": "GreedyEgyptianOneModThree",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GreedyEgyptianOneModThree/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "0315a5cf56f4a19bfa5094e726945b46ae7846ca55c3aea8c517db818d02105c",
+  "per_file_sha256": {
+    "GreedyEgyptianOneModThree.lean": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
+    "GreedyEgyptianOneModThree/Core.lean": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
+    "GreedyEgyptianOneModThree/Defs.lean": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
+    "GreedyEgyptianOneModThree/FiveModSeven.lean": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
+    "GreedyEgyptianOneModThree/OneModThree.lean": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
+    "GreedyEgyptianOneModThree/Sanity.lean": "fc0a21eb902250fc289457e02e799a4d8ab508dac007dce43a9f0aac9772bb06",
+    "GreedyEgyptianOneModThree/Verify.lean": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da"
+  },
+  "inputs_sha256": {
+    "GreedyEgyptianOneModThree/Verify.lean": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da",
+    "GreedyEgyptianOneModThree.lean": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
+    "GreedyEgyptianOneModThree/Core.lean": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
+    "GreedyEgyptianOneModThree/Defs.lean": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
+    "GreedyEgyptianOneModThree/FiveModSeven.lean": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
+    "GreedyEgyptianOneModThree/OneModThree.lean": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
+    "GreedyEgyptianOneModThree/Sanity.lean": "fc0a21eb902250fc289457e02e799a4d8ab508dac007dce43a9f0aac9772bb06",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b5548842efcfbc4feec3ee1aaf8d43b9799f82ff577f873c36b3367ce34b9046"
+  },
+  "per_file_code_signatures": {
+    "GreedyEgyptianOneModThree.lean": {
+      "code_sha256": "51db33465007d37f5dd048bdad8be2f1198044fca5a0412e8c368b6082a7e360",
+      "code_lines": 6,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Core.lean": {
+      "code_sha256": "2d4569ccb5cf69bcb760a1815b2a66e63586bcb09ff974fa707a2d2b6b1b8425",
+      "code_lines": 284,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Defs.lean": {
+      "code_sha256": "7a7fce39a7043b31543ad07a1b28686e5e6488ade24e6daa5dacd57881c5c188",
+      "code_lines": 38,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/FiveModSeven.lean": {
+      "code_sha256": "d307bcead1f110fe1693912004d0c6bb6cfe2d8ba0ecf97435d0b85a8b692a38",
+      "code_lines": 643,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          559,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/OneModThree.lean": {
+      "code_sha256": "b2a135ab876e83d16732e8387e9a36fe369893300d29509afac2485f07ccd602",
+      "code_lines": 1043,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          441,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "decl_doc"
+        ],
+        [
+          491,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ],
+        [
+          647,
+          false,
+          "decl_doc"
+        ],
+        [
+          676,
+          false,
+          "decl_doc"
+        ],
+        [
+          794,
+          false,
+          "decl_doc"
+        ],
+        [
+          822,
+          false,
+          "decl_doc"
+        ],
+        [
+          870,
+          false,
+          "decl_doc"
+        ],
+        [
+          987,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Sanity.lean": {
+      "code_sha256": "6702d2f846bc419bb6582a9251bab1c4f5083826c2d3b68e32af3b8298d51f68",
+      "code_lines": 142,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          115,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Verify.lean": {
+      "code_sha256": "5b8a0e64ea270ca41e98db2e1f8c76c658930485ec3abf5c09464834818487b9",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b5548842efcfbc4feec3ee1aaf8d43b9799f82ff577f873c36b3367ce34b9046",
+    "lakefile.toml": "5484ce3699f162ac3447d0533bfd21772dbd3e0fdbc60acefcfecb353adeb582"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GreedyEgyptianOneModThree.unitSum_zero_entry",
+      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg",
+      "GreedyEgyptianOneModThree.trap57Residues_neg",
+      "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
+      "GreedyEgyptianOneModThree.isGreedyDenom_pos",
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous",
+      "GreedyEgyptianOneModThree.trap57Residues_pos",
+      "GreedyEgyptianOneModThree.congrMod_pos",
+      "GreedyEgyptianOneModThree.inProg_pos",
+      "GreedyEgyptianOneModThree.congrMod_neg",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous",
+      "GreedyEgyptianOneModThree.trapResidues_neg",
+      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg",
+      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous",
+      "GreedyEgyptianOneModThree.greedyStep_pos",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous",
+      "GreedyEgyptianOneModThree.greedyNeverStops_pos",
+      "GreedyEgyptianOneModThree.inTrap_pos",
+      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos",
+      "GreedyEgyptianOneModThree.greedyStep_neg",
+      "GreedyEgyptianOneModThree.inTrap57_pos",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
+      "GreedyEgyptianOneModThree.unitSum_pos",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
+      "GreedyEgyptianOneModThree.inTrap57_neg",
+      "GreedyEgyptianOneModThree.inProg_neg",
+      "GreedyEgyptianOneModThree.inTrap_neg",
+      "GreedyEgyptianOneModThree.unitSum_neg",
+      "GreedyEgyptianOneModThree.isGreedyDenom_neg",
+      "GreedyEgyptianOneModThree.trapResidues_pos",
+      "GreedyEgyptianOneModThree.isLowestTerms_pos",
+      "GreedyEgyptianOneModThree.isLowestTerms_neg",
+      "GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg",
+      "GreedyEgyptianOneModThree.greedyNeverStops_neg"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 15,
+    "negative_tests": 16,
+    "errors": []
+  },
+  "axioms_out": "GreedyEgyptianOneModThree/axioms.out"
+}

@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdos Problem #282)"
+  description: "For an arithmetic progression c mod k, the restricted greedy Egyptian fraction algorithm repeatedly subtracts the largest reciprocal 1/d (d = c mod k) not exceeding the remaining fraction (Erdos Problem #282). This pure core Lean 4 formalization (zero Mathlib imports, zero sorry outside the challenge template, zero native_decide, standard axioms only) proves 16 compared theorems: the 22-class 1 mod 3 six-step lowest-terms staircase (1, 2, 3, 4, 5, 6) modulo 1050, witnesses 3/17, 1/77, and 1/119 in memoryless and distinct forms with explicit sums, and the single-step, four-step, and modulo-5 staircase lemmas; the common 1 mod 3 / 1 mod 6 orbit and 1 mod 6 non-termination (all 22 classes, 3/17, 5-term sum for 1/77); the 5 mod 7 seven-phase lowest-terms staircase (1, 1, 3, 7, 1, 3, 1) modulo 5439 with witness 2/31 and an 8-term sum; and |ds| * q = p (mod 3). No priority is claimed on 1 mod 3 (reuses 1/119 witness from Ilia Pauzner, PR #7716). Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/greedy-3k-plus-1-never-stops"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11D68"]
+
+sources:
+  - title: "Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdos Problem #282)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/greedy-3k-plus-1-never-stops"
+    type: paper
+    location: "https://mathdiscoveries.org/results/greedy-3k-plus-1-never-stops"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion write-up and archive (forthcoming; unpublished companion page, not yet live) for this pure core Lean 4 formalization of restricted greedy Egyptian fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (16 compared theorems: 10 main, 6 auxiliary; zero Mathlib imports, zero sorry outside Challenge.lean, zero native_decide, standard axioms only). No priority is claimed on 1 mod 3 (prior proof on 1/119: Ilia Pauzner, PR #7716, whose 1/119 witness is reused here). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Formal proof of non-termination for 1 mod 3 greedy Egyptian fractions (google-deepmind/formal-conjectures PR #7716)"
+    authors:
+      - "Ilia Pauzner"
+    id: "https://github.com/google-deepmind/formal-conjectures/pull/7716"
+    type: other
+    location: "https://github.com/google-deepmind/formal-conjectures/pull/7716"
+    relationship: other
+    author_endorsement: not-contacted
+    note: "Opened 2026-11-01 (unmerged; read in full from PR #7716 diff and write-up), proving non-termination of the 1 mod 3 greedy Egyptian fraction algorithm in Lean 4 on 1/119 via a 6-class forward-invariant subset modulo 1050 and the six-step numerator staircase. This pure core Lean 4 package (zero Mathlib imports, zero Lean code copied from PR #7716) also proves and extends those 1 mod 3 results, reusing the 1/119 witness from Pauzner's PR #7716; no priority is claimed on 1 mod 3. Alongside the 1/119 witness, it proves the full 22-class 1 mod 3 trap, witnesses 3/17 and 1/77, the single-step, four-step, and modulo-5 lemmas, the 1 mod 6 corollary and common 1 mod 3 / 1 mod 6 orbit theorem, the distinct 5 mod 7 companion trap and seven-phase lowest-terms staircase modulo 5439 with witness 2/31, and the 1 mod 3 term-count residue law."
+  - title: "FormalConjectures/ErdosProblems/282.lean"
+    authors:
+      - "The Formal Conjectures Authors"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/282.lean"
+    type: other
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/282.lean"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Upstream formal-conjectures statement of Erdős Problem #282 and its Graham arithmetic-progression variant (read in full; erdos_282.variants.graham remained unmerged with sorry on branch main as of 2026-12-11)."
+  - title: "Old and new problems and results in combinatorial number theory"
+    authors:
+      - "P. Erdős"
+      - "R. L. Graham"
+    id: "https://zbmath.org/3675978"
+    type: book
+    location: "Monographies de L'Enseignement Mathématique 28, Université de Genève (1980), p. 30 (Problem #282), Zbl 0434.10001"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source posing Erdős Problem #282 on termination of the greedy Egyptian fraction algorithm restricted to arithmetic progressions (primary 1980 text not directly inspected; relied on secondhand via google-deepmind/formal-conjectures Problem #282 and Pauzner PR #7716)."
+  - title: "On finite sums of unit fractions"
+    authors:
+      - "R. L. Graham"
+    id: "https://doi.org/10.1112/plms/s3-14.2.193"
+    type: paper
+    location: "Proc. London Math. Soc. (3) 14 (1964), 193–207"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source characterizing finite distinct unit-fraction representability in arithmetic progressions (primary 1964 text not directly inspected; relied on secondhand via Erdős and Graham (1980), google-deepmind/formal-conjectures Problem #282, and Pauzner PR #7716. This formalization verifies explicit finite distinct unit-fraction decompositions directly in Lean 4 rather than invoking Graham's general criterion)."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/pull/7716"
+    relationship: other
+    note: "Ilia Pauzner's PR #7716 (opened 2026-11-01, unmerged; read in full) proved non-termination for denominators 1 mod 3 on 1/119 via a 6-class forward-invariant subset modulo 1050 and the six-step staircase. This pure core Lean 4 package (zero Mathlib imports, zero Lean code copied from PR #7716) also proves and extends those results, reusing the 1/119 witness from Pauzner's PR #7716; no priority is claimed on 1 mod 3. It formalizes the full 22-class 1 mod 3 trap, witnesses 3/17, 1/77, and 1/119, the single-step, four-step, and modulo-5 lemmas, the 1 mod 6 corollary and common 1 mod 3 / 1 mod 6 orbit theorem, the distinct 5 mod 7 companion (2/31, modulo 5439, seven-phase lowest-terms staircase), and the 1 mod 3 term-count residue law."
+
+status:
+  scope: "Pure core Lean 4.35 (zero Mathlib imports) formalization of all 16 compared theorems (10 main, 6 auxiliary; 78 public theorems and lemmas explicitly listed in GreedyEgyptianOneModThree/Verify.lean): Solution.lean and the audited GreedyEgyptianOneModThree library contain zero sorry, zero native_decide, and standard axioms only (propext, Classical.choice, Quot.sound), while Challenge.lean holds the intentional Palomar Comparator sorry placeholders. The wider two-ending staircase conjecture (open; checked computationally only on finite censuses in the archive dossier), Stein's odd-denominator case of Erdős #282 (open), and further unreviewed progressions beyond 5 mod 7 are explicitly outside the formalized theorems (see BARRIERS.md)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build and Verify.lean axiom checks on Solution.lean and the library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); prompt transcripts, session logs, and internal audit-seat metadata are omitted from standalone public exports."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "0.00 (local build)"
+        hardware: "local machine"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and GreedyEgyptianOneModThree/Verify.lean)."
+  spend_usd: "0.00 (local build)"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Prompt transcripts, session logs, and internal audit-seat metadata are omitted from standalone public exports. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via GreedyEgyptianOneModThree/Verify.lean (78 public theorems and lemmas explicitly listed; zero sorry, zero native_decide, standard axioms only in Solution.lean and the audited library; Challenge.lean holds the intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment mapped all 16 formal Lean theorem statements against their informal mathematical statements; the pinned GreedyEgyptianOneModThree/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, and all 14 domain-model checks. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "GreedyEgyptianOneModThree"
+  theorems:
+    - name: "inTrap_iff_prime_powers"
+      informal: "Prime-power characterization of the 22 trap classes modulo 1050 (mod 2, mod 3, mod 7, and 11 classes mod 25)."
+    - name: "greedy_never_stops_implies_distinct"
+      informal: "For 0 < c, 0 < k, 0 < q, c * p < q, and k * p <= q, every infinite memoryless greedy orbit has strictly increasing denominators, so memoryless non-termination implies distinct-denominator non-termination."
+    - name: "trap_six_step_staircase"
+      informal: "Every trapped 1/Q executes an infinite 1 mod 3 greedy orbit with periodic lowest-terms numerators 1, 2, 3, 4, 5, 6 and returns to the 22-class trap every 6 steps."
+    - name: "inTrap_never_stops"
+      informal: "For every Q in the 22-class trap modulo 1050, both distinct-denominator and memoryless 1 mod 3 greedy algorithms never terminate from 1/Q."
+    - name: "three_seventeenths_counterexample"
+      informal: "Both 1 mod 3 greedy forms never terminate on 3/17, yet [7, 34, 238] gives a finite distinct 1 mod 3 unit-fraction sum for 3/17."
+    - name: "one_seventy_seventh_counterexample"
+      informal: "Both 1 mod 3 greedy forms never terminate on 1/77, yet [88, 616] gives a finite distinct 1 mod 3 unit-fraction sum for 1/77."
+    - name: "one_one_hundred_nineteenth_counterexample"
+      informal: "Both 1 mod 3 greedy forms never terminate on 1/119, yet [136, 952] gives a finite distinct 1 mod 3 unit-fraction sum for 1/119."
+    - name: "one_mod_six_never_stops"
+      informal: "Under 1 mod 6 denominators, both greedy forms never terminate from 1/Q for all Q in the 22-class trap nor from 3/17, and [85, 1285, 4369, 4675, 764575] gives a finite distinct 1 mod 6 sum for 1/77."
+    - name: "inTrap57_never_stops"
+      informal: "For every Q in the 2-class 5 mod 7 trap modulo 5439 ({5254, 5401}), both distinct-denominator and memoryless 5 mod 7 greedy algorithms never terminate from 1/Q."
+    - name: "two_thirty_firsts_five_mod_seven_counterexample"
+      informal: "Both 5 mod 7 greedy forms never terminate on 2/31, yet [33, 40, 152, 572, 1475, 4842, 868775, 3902652] gives a finite distinct 5 mod 7 unit-fraction sum for 2/31."
+    - name: "stopping_term_count_mod_three"
+      informal: "Every finite distinct positive 1 mod 3 unit-fraction sum ds for p/q satisfies |ds| * q = p (mod 3)."
+    - name: "trap57_seven_step_staircase"
+      informal: "Every Q in the 5 mod 7 trap modulo 5439 executes an infinite 5 mod 7 greedy orbit with periodic lowest-terms numerators 1, 1, 3, 7, 1, 3, 1 and returns to the trap every 7 steps."
+    - name: "common_orbit_one_mod_three_and_six"
+      informal: "From every Q in the 22-class trap and from 3/17, the 1 mod 3 and 1 mod 6 greedy algorithms follow a single shared remainder orbit with the exact same greedy denominator at every step."
+    - name: "greedy_one_mod_three_single_step"
+      informal: "One-step 1 mod 3 staircase update: from 1/q with q = 2 (mod 3), greedy picks q + 2 giving 2/(q*(q+2)) and q*(q+2)+1 = (q+1)^2; from a/q with a >= 2, q + 1 = a*m, 3 | m, greedy picks m + 1 giving (a+1)/(q*(m+1)) and q*(m+1)+1 = m*(q+a)."
+    - name: "one_mod_three_first_four_steps"
+      informal: "For Q + 1 = 6*c (c >= 1) and s = c^2, the first four 1 mod 3 greedy denominators from 1/Q are 6c+1, 18s+1, 6s(36s+1)+1, and 3s(36s+1)(324s^2+9s+1)+1, with lowest-terms remainders 2/q1, 3/q2, 4/q3, q3 + 1 = 4*m4, 3 | m4, and unreduced fourth numerator 5."
+    - name: "one_mod_three_step4_mod_five"
+      informal: "For Q + 1 = 6*c (c >= 1), m4 is congruent to 0 or 4 (mod 5); m4 = 4 (mod 5) iff 5 divides both q3 and d4, and m4 = 0 (mod 5) iff c = 0, 2, or 3 (mod 5)."
+
+acknowledgements: "Built in pure core Lean 4 (zero Mathlib imports); mathematical background and prior work credited to Ilia Pauzner (google-deepmind/formal-conjectures PR #7716), The Formal Conjectures Authors, P. Erdős, and R. L. Graham."

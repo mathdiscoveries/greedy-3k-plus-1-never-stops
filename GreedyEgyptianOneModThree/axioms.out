@@ -1,0 +1,88 @@
+'GreedyEgyptianOneModThree.inTrap_iff_prime_powers' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GreedyEgyptianOneModThree.trap_six_step_staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_never_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.three_seventeenths_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.one_seventy_seventh_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GreedyEgyptianOneModThree.one_mod_six_never_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_never_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GreedyEgyptianOneModThree.stopping_term_count_mod_three' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.trap57_seven_step_staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GreedyEgyptianOneModThree.greedy_one_mod_three_single_step' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.one_mod_three_first_four_steps' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.one_mod_three_step4_mod_five' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.congrMod_iff_mod_eq' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_iff_mod' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_iff_mods' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_ge_77' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inProg_of_mod' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isGreedyDenom_of_bounds' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.greedyStep_of_div' depends on axioms: [propext]
+'GreedyEgyptianOneModThree.greedy_step_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.not_mem_range_map_of_strict_mono' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.greedy_never_stops_cons' does not depend on any axioms
+'GreedyEgyptianOneModThree.sixStep_of_inTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.trapBlockQ_inTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.trapOrbit_step_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.trapOrbit_step_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_iff_mod' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_iff_mods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_ge_5254' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.step1_57_of_inTrap57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.steps2_to_7_of_inMid57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.trap57BlockQ_inTrap57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.trap57Orbit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.inMid57_greedy_never_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.inProg_pos' does not depend on any axioms
+'GreedyEgyptianOneModThree.inProg_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isGreedyDenom_pos' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isGreedyDenom_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.greedyStep_pos' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.greedyStep_neg' depends on axioms: [propext]
+'GreedyEgyptianOneModThree.greedyNeverStops_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.greedyNeverStops_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyEgyptianOneModThree.unitSum_pos' does not depend on any axioms
+'GreedyEgyptianOneModThree.unitSum_neg' does not depend on any axioms
+'GreedyEgyptianOneModThree.unitSum_zero_entry' does not depend on any axioms
+'GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos' depends on axioms: [propext]
+'GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg' does not depend on any axioms
+'GreedyEgyptianOneModThree.trapResidues_pos' does not depend on any axioms
+'GreedyEgyptianOneModThree.trapResidues_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_pos' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.trap57Residues_pos' does not depend on any axioms
+'GreedyEgyptianOneModThree.trap57Residues_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_pos' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.congrMod_pos' does not depend on any axioms
+'GreedyEgyptianOneModThree.congrMod_neg' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.isLowestTerms_pos' does not depend on any axioms
+'GreedyEgyptianOneModThree.isLowestTerms_neg' does not depend on any axioms
+'GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous' does not depend on any axioms
+'GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous' does not depend on any axioms
+'GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous' depends on axioms: [propext]
+'GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous' does not depend on any axioms
+'GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous' does not depend on any axioms

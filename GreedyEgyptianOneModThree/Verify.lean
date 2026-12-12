@@ -1,0 +1,103 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+import GreedyEgyptianOneModThree
+
+/-!
+# Axiom audit
+
+`#print axioms` for every public theorem across the import closure of
+`GreedyEgyptianOneModThree` (all 16 compared theorems of `Challenge.lean` plus
+all supporting library and sanity theorems). Each may depend only on `propext`,
+`Classical.choice`, and `Quot.sound`.
+
+Generated and checked by AI systems.
+-/
+
+-- Compared theorems (16)
+#print axioms GreedyEgyptianOneModThree.inTrap_iff_prime_powers
+#print axioms GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct
+#print axioms GreedyEgyptianOneModThree.trap_six_step_staircase
+#print axioms GreedyEgyptianOneModThree.inTrap_never_stops
+#print axioms GreedyEgyptianOneModThree.three_seventeenths_counterexample
+#print axioms GreedyEgyptianOneModThree.one_seventy_seventh_counterexample
+#print axioms GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample
+#print axioms GreedyEgyptianOneModThree.one_mod_six_never_stops
+#print axioms GreedyEgyptianOneModThree.inTrap57_never_stops
+#print axioms GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample
+#print axioms GreedyEgyptianOneModThree.stopping_term_count_mod_three
+#print axioms GreedyEgyptianOneModThree.trap57_seven_step_staircase
+#print axioms GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six
+#print axioms GreedyEgyptianOneModThree.greedy_one_mod_three_single_step
+#print axioms GreedyEgyptianOneModThree.one_mod_three_first_four_steps
+#print axioms GreedyEgyptianOneModThree.one_mod_three_step4_mod_five
+
+-- Supporting library theorems
+#print axioms GreedyEgyptianOneModThree.congrMod_iff_mod_eq
+#print axioms GreedyEgyptianOneModThree.inTrap_iff_mod
+#print axioms GreedyEgyptianOneModThree.inTrap_iff_mods
+#print axioms GreedyEgyptianOneModThree.inTrap_ge_77
+#print axioms GreedyEgyptianOneModThree.inProg_of_mod
+#print axioms GreedyEgyptianOneModThree.isGreedyDenom_of_bounds
+#print axioms GreedyEgyptianOneModThree.greedyStep_of_div
+#print axioms GreedyEgyptianOneModThree.greedy_step_shrink
+#print axioms GreedyEgyptianOneModThree.not_mem_range_map_of_strict_mono
+#print axioms GreedyEgyptianOneModThree.greedy_never_stops_cons
+#print axioms GreedyEgyptianOneModThree.sixStep_of_inTrap
+#print axioms GreedyEgyptianOneModThree.trapBlockQ_inTrap
+#print axioms GreedyEgyptianOneModThree.trapOrbit_step_3
+#print axioms GreedyEgyptianOneModThree.trapOrbit_step_6
+#print axioms GreedyEgyptianOneModThree.inTrap57_iff_mod
+#print axioms GreedyEgyptianOneModThree.inTrap57_iff_mods
+#print axioms GreedyEgyptianOneModThree.inTrap57_ge_5254
+#print axioms GreedyEgyptianOneModThree.step1_57_of_inTrap57
+#print axioms GreedyEgyptianOneModThree.steps2_to_7_of_inMid57
+#print axioms GreedyEgyptianOneModThree.trap57BlockQ_inTrap57
+#print axioms GreedyEgyptianOneModThree.trap57Orbit_step
+#print axioms GreedyEgyptianOneModThree.inMid57_greedy_never_stops
+
+-- Sanity and non-vacuity theorems
+#print axioms GreedyEgyptianOneModThree.inProg_pos
+#print axioms GreedyEgyptianOneModThree.inProg_neg
+#print axioms GreedyEgyptianOneModThree.isGreedyDenom_pos
+#print axioms GreedyEgyptianOneModThree.isGreedyDenom_neg
+#print axioms GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg
+#print axioms GreedyEgyptianOneModThree.greedyStep_pos
+#print axioms GreedyEgyptianOneModThree.greedyStep_neg
+#print axioms GreedyEgyptianOneModThree.greedyNeverStops_pos
+#print axioms GreedyEgyptianOneModThree.greedyNeverStops_neg
+#print axioms GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos
+#print axioms GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg
+#print axioms GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg
+#print axioms GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos
+#print axioms GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg
+#print axioms GreedyEgyptianOneModThree.unitSum_pos
+#print axioms GreedyEgyptianOneModThree.unitSum_neg
+#print axioms GreedyEgyptianOneModThree.unitSum_zero_entry
+#print axioms GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos
+#print axioms GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg
+#print axioms GreedyEgyptianOneModThree.trapResidues_pos
+#print axioms GreedyEgyptianOneModThree.trapResidues_neg
+#print axioms GreedyEgyptianOneModThree.inTrap_pos
+#print axioms GreedyEgyptianOneModThree.inTrap_neg
+#print axioms GreedyEgyptianOneModThree.trap57Residues_pos
+#print axioms GreedyEgyptianOneModThree.trap57Residues_neg
+#print axioms GreedyEgyptianOneModThree.inTrap57_pos
+#print axioms GreedyEgyptianOneModThree.inTrap57_neg
+#print axioms GreedyEgyptianOneModThree.congrMod_pos
+#print axioms GreedyEgyptianOneModThree.congrMod_neg
+#print axioms GreedyEgyptianOneModThree.isLowestTerms_pos
+#print axioms GreedyEgyptianOneModThree.isLowestTerms_neg
+#print axioms GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous
+#print axioms GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous
+#print axioms GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous
+#print axioms GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous
+#print axioms GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous
+#print axioms GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous
+#print axioms GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous
+#print axioms GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous
+#print axioms GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous

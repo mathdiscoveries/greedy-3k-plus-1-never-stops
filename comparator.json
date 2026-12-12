@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GreedyEgyptianOneModThree.inTrap_iff_prime_powers",
+    "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct",
+    "GreedyEgyptianOneModThree.trap_six_step_staircase",
+    "GreedyEgyptianOneModThree.inTrap_never_stops",
+    "GreedyEgyptianOneModThree.three_seventeenths_counterexample",
+    "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample",
+    "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample",
+    "GreedyEgyptianOneModThree.one_mod_six_never_stops",
+    "GreedyEgyptianOneModThree.inTrap57_never_stops",
+    "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample",
+    "GreedyEgyptianOneModThree.stopping_term_count_mod_three",
+    "GreedyEgyptianOneModThree.trap57_seven_step_staircase",
+    "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six",
+    "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step",
+    "GreedyEgyptianOneModThree.one_mod_three_first_four_steps",
+    "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
