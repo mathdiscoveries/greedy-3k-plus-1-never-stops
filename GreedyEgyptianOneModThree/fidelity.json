@@ -3,7 +3,7 @@
   "target": "GreedyEgyptianOneModThree",
   "spec_module": "Challenge",
   "spec_sha256": "246d5fda6936fb57447ca56f2c0618cb816a244ded45e5bd5ea034e62a7f0400",
-  "sources_sha256": "0315a5cf56f4a19bfa5094e726945b46ae7846ca55c3aea8c517db818d02105c",
+  "sources_sha256": "557ba75a87d1b92f58c4b69aea9db93d2d1b906690f744731da04ab8956c5d25",
   "discipline": "pure-math",
   "scope": {
     "ceiling": "The sixteen compared theorem statements in the informal claim ledger.",
@@ -400,5 +400,6 @@
     }
   ],
   "verdict": "PASS",
-  "blocking_reds": 0
+  "blocking_reds": 0,
+  "shipped_source_files": 7
 }

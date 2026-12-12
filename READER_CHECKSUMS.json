@@ -3,27 +3,46 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
-      "path": "CITATION.cff",
-      "source_sha256": "492cda8405a9298f1b7f2e2a2d094f4f861c3f3a68cdd845184355a333092318",
-      "source_lines": 11,
-      "reader_sha256": "b031b3cc9230292d5881047952a93109b5b592a33a2d801e46837c9236a0ecda",
-      "reader_lines": 10,
-      "summary": "standalone reader metadata export"
+      "path": "GreedyEgyptianOneModThree/Sanity.lean",
+      "source_sha256": "09cc5a9b18aea0ff4dd66c16d26debd1e3f4a770dc4e54f467e38c60e2b91098",
+      "source_lines": 191,
+      "reader_sha256": "09cc5a9b18aea0ff4dd66c16d26debd1e3f4a770dc4e54f467e38c60e2b91098",
+      "reader_lines": 191,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "fc0a21eb902250fc289457e02e799a4d8ab508dac007dce43a9f0aac9772bb06",
+      "dossier_code_sha256": "6702d2f846bc419bb6582a9251bab1c4f5083826c2d3b68e32af3b8298d51f68",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          115,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "GreedyEgyptianOneModThree/fidelity.json",
       "source_sha256": "9a81623be5f86c3f65cca92f122104321ee8a283c3c6641441cf7015bcdd515e",
       "source_lines": 465,
-      "reader_sha256": "fc2766c043d64188ec6643931f516ef4cc9e267d86a6c61b8419735c54a0a928",
-      "reader_lines": 404,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "7e4378e61179a864e0cf62f448713baa636ec8e44f48a3a207e589f78913503f",
+      "reader_lines": 405,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "GreedyEgyptianOneModThree/receipt.json",
-      "source_sha256": "97fcdf7293e68fab7f1ac0df55773d09e7a962ebd126470a096c4a44e92ea596",
-      "source_lines": 1676,
-      "reader_sha256": "ccb317aabe930b188d56b2be20a220f7de131a54842c735bdf0fd8367be66cb6",
-      "reader_lines": 1427,
+      "source_sha256": "847fe95628320d2ce838c0abc8226a179aafc562e4fa3e494d8d52052cab3757",
+      "source_lines": 1689,
+      "reader_sha256": "8dbf53e66f8635bd2366162bb360f14cbd3af597db061d41462c14b882093716",
+      "reader_lines": 1428,
       "summary": "standalone reader metadata export"
     },
     {

@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "GreedyEgyptianOneModThree/Verify.lean",
-  "declarations_verified": 78,
-  "axioms_stdout_sha256": "1010325be0f74a585854c0bada71227d140063cd6284ce71b8d5d843527c940b",
+  "print_axioms_statements": 78,
   "kernel_bound": true,
   "spec_footguns": [],
   "fidelity": {
@@ -22,6 +21,594 @@
     },
     "errors": []
   },
+  "target": "GreedyEgyptianOneModThree",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GreedyEgyptianOneModThree/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "557ba75a87d1b92f58c4b69aea9db93d2d1b906690f744731da04ab8956c5d25",
+  "per_file_sha256": {
+    "GreedyEgyptianOneModThree.lean": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
+    "GreedyEgyptianOneModThree/Core.lean": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
+    "GreedyEgyptianOneModThree/Defs.lean": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
+    "GreedyEgyptianOneModThree/FiveModSeven.lean": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
+    "GreedyEgyptianOneModThree/OneModThree.lean": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
+    "GreedyEgyptianOneModThree/Sanity.lean": "09cc5a9b18aea0ff4dd66c16d26debd1e3f4a770dc4e54f467e38c60e2b91098",
+    "GreedyEgyptianOneModThree/Verify.lean": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da"
+  },
+  "inputs_sha256": {
+    "GreedyEgyptianOneModThree/Verify.lean": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da",
+    "GreedyEgyptianOneModThree.lean": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
+    "GreedyEgyptianOneModThree/Core.lean": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
+    "GreedyEgyptianOneModThree/Defs.lean": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
+    "GreedyEgyptianOneModThree/FiveModSeven.lean": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
+    "GreedyEgyptianOneModThree/OneModThree.lean": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
+    "GreedyEgyptianOneModThree/Sanity.lean": "09cc5a9b18aea0ff4dd66c16d26debd1e3f4a770dc4e54f467e38c60e2b91098",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b5548842efcfbc4feec3ee1aaf8d43b9799f82ff577f873c36b3367ce34b9046"
+  },
+  "per_file_code_signatures": {
+    "GreedyEgyptianOneModThree.lean": {
+      "code_sha256": "51db33465007d37f5dd048bdad8be2f1198044fca5a0412e8c368b6082a7e360",
+      "code_lines": 6,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Core.lean": {
+      "code_sha256": "2d4569ccb5cf69bcb760a1815b2a66e63586bcb09ff974fa707a2d2b6b1b8425",
+      "code_lines": 284,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Defs.lean": {
+      "code_sha256": "7a7fce39a7043b31543ad07a1b28686e5e6488ade24e6daa5dacd57881c5c188",
+      "code_lines": 38,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/FiveModSeven.lean": {
+      "code_sha256": "d307bcead1f110fe1693912004d0c6bb6cfe2d8ba0ecf97435d0b85a8b692a38",
+      "code_lines": 643,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          559,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/OneModThree.lean": {
+      "code_sha256": "b2a135ab876e83d16732e8387e9a36fe369893300d29509afac2485f07ccd602",
+      "code_lines": 1043,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          441,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "decl_doc"
+        ],
+        [
+          491,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ],
+        [
+          647,
+          false,
+          "decl_doc"
+        ],
+        [
+          676,
+          false,
+          "decl_doc"
+        ],
+        [
+          794,
+          false,
+          "decl_doc"
+        ],
+        [
+          822,
+          false,
+          "decl_doc"
+        ],
+        [
+          870,
+          false,
+          "decl_doc"
+        ],
+        [
+          987,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Sanity.lean": {
+      "code_sha256": "6702d2f846bc419bb6582a9251bab1c4f5083826c2d3b68e32af3b8298d51f68",
+      "code_lines": 142,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          115,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GreedyEgyptianOneModThree/Verify.lean": {
+      "code_sha256": "5b8a0e64ea270ca41e98db2e1f8c76c658930485ec3abf5c09464834818487b9",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "b5548842efcfbc4feec3ee1aaf8d43b9799f82ff577f873c36b3367ce34b9046",
+    "lakefile.toml": "5484ce3699f162ac3447d0533bfd21772dbd3e0fdbc60acefcfecb353adeb582"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GreedyEgyptianOneModThree.unitSum_zero_entry",
+      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg",
+      "GreedyEgyptianOneModThree.trap57Residues_neg",
+      "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
+      "GreedyEgyptianOneModThree.isGreedyDenom_pos",
+      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous",
+      "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous",
+      "GreedyEgyptianOneModThree.trap57Residues_pos",
+      "GreedyEgyptianOneModThree.congrMod_pos",
+      "GreedyEgyptianOneModThree.inProg_pos",
+      "GreedyEgyptianOneModThree.congrMod_neg",
+      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous",
+      "GreedyEgyptianOneModThree.trapResidues_neg",
+      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg",
+      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos",
+      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous",
+      "GreedyEgyptianOneModThree.greedyStep_pos",
+      "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous",
+      "GreedyEgyptianOneModThree.greedyNeverStops_pos",
+      "GreedyEgyptianOneModThree.inTrap_pos",
+      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos",
+      "GreedyEgyptianOneModThree.greedyStep_neg",
+      "GreedyEgyptianOneModThree.inTrap57_pos",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg",
+      "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous",
+      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg",
+      "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
+      "GreedyEgyptianOneModThree.unitSum_pos",
+      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
+      "GreedyEgyptianOneModThree.inTrap57_neg",
+      "GreedyEgyptianOneModThree.inProg_neg",
+      "GreedyEgyptianOneModThree.inTrap_neg",
+      "GreedyEgyptianOneModThree.unitSum_neg",
+      "GreedyEgyptianOneModThree.isGreedyDenom_neg",
+      "GreedyEgyptianOneModThree.trapResidues_pos",
+      "GreedyEgyptianOneModThree.isLowestTerms_pos",
+      "GreedyEgyptianOneModThree.isLowestTerms_neg",
+      "GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg",
+      "GreedyEgyptianOneModThree.greedyNeverStops_neg"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 15,
+    "negative_tests": 16,
+    "errors": []
+  },
+  "declarations_verified": 78,
+  "axioms_stdout_sha256": "1010325be0f74a585854c0bada71227d140063cd6284ce71b8d5d843527c940b",
+  "axioms_out": "GreedyEgyptianOneModThree/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -837,591 +1424,5 @@
         "GreedyEgyptianOneModThree.unitSum_neg"
       ]
     }
-  },
-  "target": "GreedyEgyptianOneModThree",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "GreedyEgyptianOneModThree/Sanity.lean",
-  "source_files": 7,
-  "sources_sha256": "0315a5cf56f4a19bfa5094e726945b46ae7846ca55c3aea8c517db818d02105c",
-  "per_file_sha256": {
-    "GreedyEgyptianOneModThree.lean": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
-    "GreedyEgyptianOneModThree/Core.lean": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
-    "GreedyEgyptianOneModThree/Defs.lean": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
-    "GreedyEgyptianOneModThree/FiveModSeven.lean": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
-    "GreedyEgyptianOneModThree/OneModThree.lean": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
-    "GreedyEgyptianOneModThree/Sanity.lean": "fc0a21eb902250fc289457e02e799a4d8ab508dac007dce43a9f0aac9772bb06",
-    "GreedyEgyptianOneModThree/Verify.lean": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da"
-  },
-  "inputs_sha256": {
-    "GreedyEgyptianOneModThree/Verify.lean": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da",
-    "GreedyEgyptianOneModThree.lean": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
-    "GreedyEgyptianOneModThree/Core.lean": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
-    "GreedyEgyptianOneModThree/Defs.lean": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
-    "GreedyEgyptianOneModThree/FiveModSeven.lean": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
-    "GreedyEgyptianOneModThree/OneModThree.lean": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
-    "GreedyEgyptianOneModThree/Sanity.lean": "fc0a21eb902250fc289457e02e799a4d8ab508dac007dce43a9f0aac9772bb06",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "b5548842efcfbc4feec3ee1aaf8d43b9799f82ff577f873c36b3367ce34b9046"
-  },
-  "per_file_code_signatures": {
-    "GreedyEgyptianOneModThree.lean": {
-      "code_sha256": "51db33465007d37f5dd048bdad8be2f1198044fca5a0412e8c368b6082a7e360",
-      "code_lines": 6,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GreedyEgyptianOneModThree/Core.lean": {
-      "code_sha256": "2d4569ccb5cf69bcb760a1815b2a66e63586bcb09ff974fa707a2d2b6b1b8425",
-      "code_lines": 284,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          104,
-          false,
-          "decl_doc"
-        ],
-        [
-          117,
-          false,
-          "decl_doc"
-        ],
-        [
-          177,
-          false,
-          "decl_doc"
-        ],
-        [
-          198,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GreedyEgyptianOneModThree/Defs.lean": {
-      "code_sha256": "7a7fce39a7043b31543ad07a1b28686e5e6488ade24e6daa5dacd57881c5c188",
-      "code_lines": 38,
-      "doc_slots": [
-        [
-          1,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GreedyEgyptianOneModThree/FiveModSeven.lean": {
-      "code_sha256": "d307bcead1f110fe1693912004d0c6bb6cfe2d8ba0ecf97435d0b85a8b692a38",
-      "code_lines": 643,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          396,
-          false,
-          "decl_doc"
-        ],
-        [
-          465,
-          false,
-          "decl_doc"
-        ],
-        [
-          468,
-          false,
-          "decl_doc"
-        ],
-        [
-          516,
-          false,
-          "decl_doc"
-        ],
-        [
-          552,
-          false,
-          "decl_doc"
-        ],
-        [
-          559,
-          false,
-          "decl_doc"
-        ],
-        [
-          612,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GreedyEgyptianOneModThree/OneModThree.lean": {
-      "code_sha256": "b2a135ab876e83d16732e8387e9a36fe369893300d29509afac2485f07ccd602",
-      "code_lines": 1043,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          441,
-          false,
-          "decl_doc"
-        ],
-        [
-          488,
-          false,
-          "decl_doc"
-        ],
-        [
-          491,
-          false,
-          "decl_doc"
-        ],
-        [
-          552,
-          false,
-          "decl_doc"
-        ],
-        [
-          581,
-          false,
-          "decl_doc"
-        ],
-        [
-          613,
-          false,
-          "decl_doc"
-        ],
-        [
-          634,
-          false,
-          "decl_doc"
-        ],
-        [
-          647,
-          false,
-          "decl_doc"
-        ],
-        [
-          676,
-          false,
-          "decl_doc"
-        ],
-        [
-          794,
-          false,
-          "decl_doc"
-        ],
-        [
-          822,
-          false,
-          "decl_doc"
-        ],
-        [
-          870,
-          false,
-          "decl_doc"
-        ],
-        [
-          987,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GreedyEgyptianOneModThree/Sanity.lean": {
-      "code_sha256": "6702d2f846bc419bb6582a9251bab1c4f5083826c2d3b68e32af3b8298d51f68",
-      "code_lines": 142,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          115,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GreedyEgyptianOneModThree/Verify.lean": {
-      "code_sha256": "5b8a0e64ea270ca41e98db2e1f8c76c658930485ec3abf5c09464834818487b9",
-      "code_lines": 80,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "b5548842efcfbc4feec3ee1aaf8d43b9799f82ff577f873c36b3367ce34b9046",
-    "lakefile.toml": "5484ce3699f162ac3447d0533bfd21772dbd3e0fdbc60acefcfecb353adeb582"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "GreedyEgyptianOneModThree.unitSum_zero_entry",
-      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_neg",
-      "GreedyEgyptianOneModThree.trap57Residues_neg",
-      "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
-      "GreedyEgyptianOneModThree.isGreedyDenom_pos",
-      "GreedyEgyptianOneModThree.inTrap_iff_prime_powers_nonvacuous",
-      "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous",
-      "GreedyEgyptianOneModThree.trap57Residues_pos",
-      "GreedyEgyptianOneModThree.congrMod_pos",
-      "GreedyEgyptianOneModThree.inProg_pos",
-      "GreedyEgyptianOneModThree.congrMod_neg",
-      "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous",
-      "GreedyEgyptianOneModThree.trapResidues_neg",
-      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_neg",
-      "GreedyEgyptianOneModThree.isDistinctUnitFractionSum_pos",
-      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_pos",
-      "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous",
-      "GreedyEgyptianOneModThree.greedyStep_pos",
-      "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous",
-      "GreedyEgyptianOneModThree.greedyNeverStops_pos",
-      "GreedyEgyptianOneModThree.inTrap_pos",
-      "GreedyEgyptianOneModThree.distinctGreedyNeverStops_pos",
-      "GreedyEgyptianOneModThree.greedyStep_neg",
-      "GreedyEgyptianOneModThree.inTrap57_pos",
-      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_neg",
-      "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous",
-      "GreedyEgyptianOneModThree.isDistinctGreedyDenom_zero_q_neg",
-      "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
-      "GreedyEgyptianOneModThree.unitSum_pos",
-      "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
-      "GreedyEgyptianOneModThree.inTrap57_neg",
-      "GreedyEgyptianOneModThree.inProg_neg",
-      "GreedyEgyptianOneModThree.inTrap_neg",
-      "GreedyEgyptianOneModThree.unitSum_neg",
-      "GreedyEgyptianOneModThree.isGreedyDenom_neg",
-      "GreedyEgyptianOneModThree.trapResidues_pos",
-      "GreedyEgyptianOneModThree.isLowestTerms_pos",
-      "GreedyEgyptianOneModThree.isLowestTerms_neg",
-      "GreedyEgyptianOneModThree.isGreedyDenom_zero_q_neg",
-      "GreedyEgyptianOneModThree.greedyNeverStops_neg"
-    ],
-    "nonvacuous_witnesses": 9,
-    "positive_tests": 15,
-    "negative_tests": 16,
-    "errors": []
-  },
-  "axioms_out": "GreedyEgyptianOneModThree/axioms.out"
+  }
 }

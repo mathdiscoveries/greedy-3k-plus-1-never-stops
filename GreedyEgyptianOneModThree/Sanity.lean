@@ -10,10 +10,13 @@ public import GreedyEgyptianOneModThree.OneModThree
 public import GreedyEgyptianOneModThree.FiveModSeven
 
 /-!
-# Sanity checks and non-vacuity witnesses
+# Sanity checks and leading-binder hypothesis-satisfiability witnesses
 
 Positive and negative (planted-mutant) tests for every definition of `Challenge.lean`,
-plus a non-vacuity witness for every quantified theorem.
+plus nine leading-binder hypothesis-satisfiability witnesses (and binder-inhabitation
+checks where no hypothesis binders are present) for the top-level quantified theorems
+(quantifiers nested inside conjunctions, such as the branches of
+`greedy_one_mod_three_single_step`, are not listed separately here).
 
 Generated and checked by AI systems.
 -/
@@ -148,7 +151,7 @@ theorem isLowestTerms_neg : ¬ IsLowestTerms (6, 34) 6 34 := by
   rintro ⟨_, _, _, hgcd⟩
   exact absurd hgcd (by decide)
 
-/-! ### Non-vacuity witnesses for every quantified theorem -/
+/-! ### Leading-binder hypothesis-satisfiability witnesses (nine top-level quantified theorems) -/
 
 theorem inTrap_iff_prime_powers_nonvacuous : ∃ _ : Nat, True :=
   ⟨77, trivial⟩
