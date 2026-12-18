@@ -18,12 +18,12 @@ sources:
   - title: "Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdos Problem #282)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/greedy-3k-plus-1-never-stops"
+    id: "https://doi.org/10.5281/zenodo.25396432"
     type: paper
-    location: "https://mathdiscoveries.org/results/greedy-3k-plus-1-never-stops"
+    location: "https://doi.org/10.5281/zenodo.25396432"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion write-up and archive (forthcoming; unpublished companion page, not yet live) for this pure core Lean 4 formalization of restricted greedy Egyptian fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (16 compared theorems: 10 main, 6 auxiliary; zero Mathlib imports, zero sorry outside Challenge.lean, zero native_decide, standard axioms only). No priority is claimed on 1 mod 3 (prior proof on 1/119: Ilia Pauzner, PR #7716, whose 1/119 witness is reused here). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion write-up and archive (forthcoming; unpublished companion page, not yet live) for this pure core Lean 4 formalization of restricted greedy Egyptian fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (16 compared theorems: 10 main, 6 auxiliary; zero Mathlib imports, zero sorry outside Challenge.lean, zero native_decide, standard axioms only). No priority is claimed on 1 mod 3 (prior proof on 1/119: Ilia Pauzner, PR #7716, whose 1/119 witness is reused here). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/greedy-3k-plus-1-never-stops."
   - title: "Formal proof of non-termination for 1 mod 3 greedy Egyptian fractions (google-deepmind/formal-conjectures PR #7716)"
     authors:
       - "Ilia Pauzner"
