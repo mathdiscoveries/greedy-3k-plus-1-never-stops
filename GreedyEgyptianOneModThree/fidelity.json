@@ -82,7 +82,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.InProg",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 15. Natural indices start at zero, so the first member is c and a zero stride gives the singleton {c}.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. Natural indices start at zero, so the first member is c and a zero stride gives the singleton {c}.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -92,7 +92,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.IsGreedyDenom",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 16. The universal lower bound ranges over all admissible progression members. The inequalities 0 < q ≤ p*d force both p and d positive.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The universal lower bound ranges over all admissible progression members. The inequalities 0 < q ≤ p*d force both p and d positive.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -102,7 +102,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.GreedyStep",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 17. The two positive state denominators and the positive chosen d allow division of the update identity by their product. This gives exactly y = x − 1/d as rational values.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The two positive state denominators and the positive chosen d allow division of the update identity by their product. This gives exactly y = x − 1/d as rational values.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -112,7 +112,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.GreedyNeverStops",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 18. One sequence starts at the exact input pair and takes a step at every natural index. A zero remainder has no admissible next denominator.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. One sequence starts at the exact input pair and takes a step at every natural index. A zero remainder has no admissible next denominator.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -122,7 +122,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.IsDistinctGreedyDenom",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 19. Both the candidate and every competitor in the minimum test must be absent from the history.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. Both the candidate and every competitor in the minimum test must be absent from the history.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -132,7 +132,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.DistinctGreedyNeverStops",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 19. The prefix List.range n mapped by D contains exactly the earlier choices. The update uses D n itself at each step of a single infinite orbit.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The prefix List.range n mapped by D contains exactly the earlier choices. The update uses D n itself at each step of a single infinite orbit.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -142,7 +142,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.unitSum",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 20. The base pair is (0,1). Prepending d to a tail with pair (A,B) gives (B+A*d,B*d). The second component is the product of all entries, so the rational interpretation requires positive entries.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The base pair is (0,1). Prepending d to a tail with pair (A,B) gives (B+A*d,B*d). The second component is the product of all entries, so the rational interpretation requires positive entries.",
       "restrictions": [
         "The returned pair represents a rational sum only for lists of positive entries."
       ],
@@ -160,7 +160,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.IsDistinctUnitFractionSum",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 20. The list must be duplicate-free, with each denominator positive and allowed. The target denominator is positive, and cross multiplication compares rational values.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The list must be duplicate-free, with each denominator positive and allowed. The target denominator is positive, and cross multiplication compares rational values.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -170,7 +170,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.trapResidues",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 21. All 22 entries agree in value and order. They are distinct canonical representatives modulo 1050.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. All 22 entries agree in value and order. They are distinct canonical representatives modulo 1050.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -180,7 +180,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.InTrap",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 21. A natural multiple of 1050 is added to one listed representative. This includes each representative itself.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. A natural multiple of 1050 is added to one listed representative. This includes each representative itself.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -190,7 +190,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.trap57Residues",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 22. The ordered list consists of 5254 and 5401, both strictly between 0 and 5439.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The ordered list consists of 5254 and 5401, both strictly between 0 and 5439.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -200,7 +200,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.InTrap57",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 22. The natural quotient and a listed remainder give exactly the two specified residue classes modulo 5439.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. The natural quotient and a listed remainder give exactly the two specified residue classes modulo 5439.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -210,7 +210,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.CongrMod",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 23. Independent natural shifts on the two sides allow differences of either sign. At modulus zero the equation reduces to equality.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. Independent natural shifts on the two sides allow differences of either sign. At modulus zero the equation reduces to equality.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],
@@ -220,7 +220,7 @@
     {
       "decl": "GreedyEgyptianOneModThree.IsLowestTerms",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions and Conventions, line 24. Both denominators are positive and cross multiplication fixes the value. The gcd condition applies to the proposed reduced representative.",
+      "canonical_reference": "The informal claim ledger, Definitions and Conventions. Both denominators are positive and cross multiplication fixes the value. The gcd condition applies to the proposed reduced representative.",
       "restrictions": [],
       "restriction_excerpts": [],
       "stated_in": [],

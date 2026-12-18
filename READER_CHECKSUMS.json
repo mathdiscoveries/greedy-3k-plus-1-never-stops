@@ -1,7 +1,15 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
   "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "492cda8405a9298f1b7f2e2a2d094f4f861c3f3a68cdd845184355a333092318",
+      "source_lines": 11,
+      "reader_sha256": "b031b3cc9230292d5881047952a93109b5b592a33a2d801e46837c9236a0ecda",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
     {
       "path": "GreedyEgyptianOneModThree/Sanity.lean",
       "source_sha256": "09cc5a9b18aea0ff4dd66c16d26debd1e3f4a770dc4e54f467e38c60e2b91098",
@@ -33,7 +41,7 @@
       "path": "GreedyEgyptianOneModThree/fidelity.json",
       "source_sha256": "9a81623be5f86c3f65cca92f122104321ee8a283c3c6641441cf7015bcdd515e",
       "source_lines": 465,
-      "reader_sha256": "7e4378e61179a864e0cf62f448713baa636ec8e44f48a3a207e589f78913503f",
+      "reader_sha256": "f8aed783e73ca6e477156b801a5565d5ee266d40640ccf65150cebe8b01730cd",
       "reader_lines": 405,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
