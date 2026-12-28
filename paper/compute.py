@@ -13,8 +13,9 @@ from math import gcd, isqrt
 
 from ouropen_emit import Emitter
 
-# Residues of Q mod 25 allowed by the prime-power form of the trap, used only
-# to cross-check the classes found from the orbits.
+# The unit-start search selects starts by numerator pattern alone. Its
+# cross-check, the six-step return checks and the census all use in_trap,
+# which tests Q mod 25 against this list.
 S25 = (2, 4, 6, 7, 9, 14, 16, 17, 19, 21, 24)
 
 
@@ -58,10 +59,13 @@ def in_trap57(Q):
 class Walk:
     """Greedy from p/q for c = 1, k = 3 with the denominator never formed.
 
-    History entries (p, r, j, g): at numerator p, r = (-q) mod p,
-    ceil(q/p) = (q + r)/p, d = ceil(q/p) + j, the unreduced new numerator is
-    N = r + p j and g = gcd(N, q d). The current denominator modulo X is
-    rebuilt from q0 and the history of small numbers.
+    Each step records (p, r, j, g), where r = (-q) mod p and
+    d = (q + r)/p + j. The unreduced numerator is N = r + p*j.
+    For N > 0, g = gcd(N, q*d). Replaying these steps from q0 gives
+    the reduced denominator modulo X.
+    For N = 0, the last entry stores 1 in the g slot as a placeholder.
+    classify stops at zero without replaying that entry. Replaying it
+    would give q*d modulo X, even though zero reduces to 0/1.
     """
 
     def __init__(self, p, q):
@@ -190,7 +194,7 @@ def main() -> None:
         if n % 3 == 0:
             continue
         nums = numerators(1, n, depth)
-        if nums[:depth] == (stair * depth)[:depth]:
+        if nums == (stair * depth)[:depth + 1]:
             never.append(n)
         else:
             assert 0 in nums, f'1/{n} neither stops nor climbs'
@@ -202,7 +206,7 @@ def main() -> None:
     assert classes[0] == 77
     e.emit('never_starts', len(never), note='starts 1/n, n<=nmax, no stop')
     e.emit('never_nmax', nmax, note='input_param:start bound')
-    e.emit('never_depth', depth, note='input_param:numerators compared')
+    e.emit('never_depth', depth, note='input_param:greedy steps compared')
     e.emit_table('trap_residues', commas(classes))
     assert [len({r % m for r in classes}) for m in (2, 3, 7, 25)] == [
         1, 1, 2, 11
@@ -259,6 +263,8 @@ def main() -> None:
     assert nums == [2, 3, 4, 5, 6, 1, 2, 3, 4, 5, 6, 1]
     assert all(a < b for a, b in zip(ds, ds[1:]))
     e.emit_table('nums_177', commas([1] + nums))
+    e.emit('digits177_12', digits(xs[11].denominator),
+           note='digits of the denominator after 12 steps')
     e.emit('d177_1', ds[0], note='first denominator chosen for 1/77')
     e.emit('d177_2', ds[1], note='second denominator for 1/77')
     e.emit('d177_3', ds[2], note='third denominator for 1/77')
@@ -277,18 +283,20 @@ def main() -> None:
     e.emit('q1119_1', xs[0].denominator, note='denominator after step 1')
 
     # 6. The progression 1 mod 6: the orbits coincide with 1 mod 3.
+    # 1/77 and 1/119 are least members of their classes: a set counts them once.
+    same_steps = 14
+    starts6 = {Fraction(3, 17)} | {Fraction(1, r) for r in classes}
+    assert {Fraction(1, 77), Fraction(1, 119)} <= starts6
     same = 0
-    for x0 in (Fraction(3, 17), Fraction(1, 77), Fraction(1, 119)):
-        ds3, _ = orbit(x0, 1, 3, 10)
-        ds6, _ = orbit(x0, 1, 6, 10)
-        assert ds3 == ds6, x0
+    for x0 in sorted(starts6):
+        ds3, _ = orbit(x0, 1, 3, same_steps)
+        ds6, _ = orbit(x0, 1, 6, same_steps)
+        assert len(ds3) == same_steps and ds3 == ds6, x0
         same += 1
-    for r in classes:
-        ds3, _ = orbit(Fraction(1, r), 1, 3, 6)
-        ds6, _ = orbit(Fraction(1, r), 1, 6, 6)
-        assert ds3 == ds6, r
-        same += 1
-    e.emit_ratio('same_orbits', same, same, note='starts compared')
+    e.emit_ratio('same_orbits', same, len(starts6),
+                 note='distinct starts compared')
+    e.emit('same_orbit_steps', same_steps,
+           note='input_param:steps compared from each start')
 
     # 7. The 5 mod 7 companion.
     c57 = [r for r in range(5439) if in_trap57(r)]
@@ -315,6 +323,8 @@ def main() -> None:
     assert nums[5:12] == cyc[1:] + [1]
     assert all(a < b for a, b in zip(ds, ds[1:]))
     e.emit_table('nums_231', commas([2] + nums[:13]))
+    e.emit('digits231_12', digits(xs[11].denominator),
+           note='digits of the denominator after 12 steps')
     e.emit('d231_1', ds[0], note='first denominator chosen for 2/31')
     e.emit('d231_2', ds[1], note='second denominator for 2/31')
     mid = xs[5].denominator

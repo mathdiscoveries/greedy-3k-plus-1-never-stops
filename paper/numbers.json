@@ -44,13 +44,18 @@
     },
     {
       "key": "never_depth",
-      "note": "input_param:numerators compared",
+      "note": "input_param:greedy steps compared",
       "raw": "44"
     },
     {
       "key": "never_nmax",
       "note": "input_param:start bound",
       "raw": "2200"
+    },
+    {
+      "key": "same_orbit_steps",
+      "note": "input_param:steps compared from each start",
+      "raw": "14"
     },
     {
       "key": "trap57_modulus",
@@ -274,6 +279,24 @@
       "tex": "454{,}363",
       "word": "four hundred fifty-four thousand three hundred sixty-three"
     },
+    "digits177_12": {
+      "auxiliary": false,
+      "key": "digits177_12",
+      "note": "digits of the denominator after 12 steps",
+      "ratio": null,
+      "raw": "6837",
+      "tex": "6837",
+      "word": "six thousand eight hundred thirty-seven"
+    },
+    "digits231_12": {
+      "auxiliary": false,
+      "key": "digits231_12",
+      "note": "digits of the denominator after 12 steps",
+      "ratio": null,
+      "raw": "2772",
+      "tex": "2772",
+      "word": "two thousand seven hundred seventy-two"
+    },
     "digits317_12": {
       "auxiliary": false,
       "key": "digits317_12",
@@ -313,7 +336,7 @@
     "never_depth": {
       "auxiliary": false,
       "key": "never_depth",
-      "note": "input_param:numerators compared",
+      "note": "input_param:greedy steps compared",
       "ratio": null,
       "raw": "44",
       "tex": "44",
@@ -409,13 +432,22 @@
       "tex": "539",
       "word": "five hundred thirty-nine"
     },
+    "same_orbit_steps": {
+      "auxiliary": false,
+      "key": "same_orbit_steps",
+      "note": "input_param:steps compared from each start",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
     "same_orbits": {
       "auxiliary": false,
       "key": "same_orbits",
-      "note": "starts compared",
-      "ratio": "25 of 25",
-      "raw": "25/25",
-      "tex": "25 of 25",
+      "note": "distinct starts compared",
+      "ratio": "23 of 23",
+      "raw": "23/23",
+      "tex": "23 of 23",
       "word": null
     },
     "six_step_starts": {
