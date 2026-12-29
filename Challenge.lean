@@ -24,7 +24,8 @@ namespace GreedyEgyptianOneModThree
 /-- `d` belongs to the arithmetic progression `c, c + k, c + 2k, …`. -/
 def InProg (c k d : Nat) : Prop := ∃ t : Nat, d = k * t + c
 
-/-- `d` is the least member of `c (mod k)` satisfying `1 / d ≤ p / q` (`q > 0`), i.e., `q ≤ p * d`. -/
+/-- For positive `q`, `d` is the least positive member of the progression
+`c, c + k, c + 2k, …` with `q ≤ p * d`. -/
 def IsGreedyDenom (c k p q d : Nat) : Prop :=
   0 < q ∧ InProg c k d ∧ q ≤ p * d ∧ ∀ e : Nat, InProg c k e → q ≤ p * e → d ≤ e
 
@@ -37,7 +38,8 @@ def GreedyStep (c k : Nat) (x y : Nat × Nat) : Prop :=
 def GreedyNeverStops (c k p q : Nat) : Prop :=
   ∃ s : Nat → Nat × Nat, s 0 = (p, q) ∧ ∀ n : Nat, GreedyStep c k (s n) (s (n + 1))
 
-/-- Least unused denominator `d` in `c (mod k)` satisfying `1 / d ≤ p / q` (`q > 0`). -/
+/-- For positive `q`, `d` is the least unused positive member of the progression
+`c, c + k, c + 2k, …` with `q ≤ p * d`. -/
 def IsDistinctGreedyDenom (c k : Nat) (used : List Nat) (p q d : Nat) : Prop :=
   0 < q ∧ InProg c k d ∧ d ∉ used ∧ q ≤ p * d ∧
     ∀ e : Nat, InProg c k e → e ∉ used → q ≤ p * e → d ≤ e
@@ -50,12 +52,14 @@ def DistinctGreedyNeverStops (c k p q : Nat) : Prop :=
       (s (n + 1)).1 * ((s n).2 * D n) + (s n).2 * (s (n + 1)).2 =
         (s n).1 * D n * (s (n + 1)).2
 
-/-- Unreduced rational sum of `1 / d` over positive entries of `ds` (second component `0` if `0 ∈ ds`). -/
+/-- For a list of positive denominators the pair represents the unreduced reciprocal sum.
+A zero entry makes its second component zero. -/
 def unitSum : List Nat → Nat × Nat
   | [] => (0, 1)
   | d :: ds => ((unitSum ds).2 + (unitSum ds).1 * d, (unitSum ds).2 * d)
 
-/-- `p / q` equals the sum of `1 / d` over distinct positive denominators `d ∈ ds` in `c (mod k)`. -/
+/-- For positive `q`, `p / q` equals the sum of reciprocals over the duplicate-free list `ds`
+of positive members of the progression `c, c + k, c + 2k, …`. -/
 def IsDistinctUnitFractionSum (c k p q : Nat) (ds : List Nat) : Prop :=
   ds.Nodup ∧ (∀ d ∈ ds, InProg c k d ∧ 0 < d) ∧ 0 < q ∧
     p * (unitSum ds).2 = (unitSum ds).1 * q
@@ -88,7 +92,8 @@ theorem inTrap_iff_prime_powers (Q : Nat) :
         ∃ r ∈ [2, 4, 6, 7, 9, 14, 16, 17, 19, 21, 24], CongrMod 25 Q r := by
   sorry
 
-/-- **Strict denominator growth and memoryless-to-distinct implication (`c * p < q`, `k * p ≤ q`).** -/
+/-- **Strict denominator growth and memoryless-to-distinct implication, for `0 < c`, `0 < k`,
+`0 < q`, `c * p < q` and `k * p ≤ q`.** -/
 theorem greedy_never_stops_implies_distinct (c k p q : Nat) (hc : 0 < c) (hk : 0 < k)
     (hq : 0 < q) (hcp : c * p < q) (hkp : k * p ≤ q) :
     (∀ s : Nat → Nat × Nat, s 0 = (p, q) → (∀ n : Nat, GreedyStep c k (s n) (s (n + 1))) →

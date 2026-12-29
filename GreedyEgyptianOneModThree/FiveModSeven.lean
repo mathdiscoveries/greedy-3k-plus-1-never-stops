@@ -93,7 +93,7 @@ private theorem div_mod_inv {x d inv M : Nat} (hd : d * (x / d) = x)
     _ = (x * inv) % M := by rw [hd]
     _ = ((x % M) * inv) % M := by rw [Nat.mul_mod x inv M, Nat.mul_mod (x % M) inv M, Nat.mod_mod]
 
-/-- Modular mirror of `f5Q Q1 % 5` from `r = Q1 % 5`. -/
+/-- For `InMid57 Q1`, this computes `f5Q Q1 % 5` from `r = Q1 % 5`. -/
 def f5QMod5 (r : Nat) : Nat :=
   let q2 := ((r * 3) % 5 * (r + 6)) % 5
   let m3 := ((q2 + 1) * 2) % 5
@@ -648,7 +648,8 @@ theorem inTrap57_never_stops (Q : Nat) (hQ : InTrap57 Q) :
   exact ⟨(greedy_never_stops_implies_distinct 5 7 1 Q (by decide) (by decide) (by omega)
     (by omega) (by omega)).2 hmem, hmem⟩
 
-/-- Any `Q1` satisfying `InMid57 Q1` also never terminates under `5 mod 7` greedy. -/
+/-- For every `Q1` satisfying `InMid57 Q1`, the memoryless `5 mod 7` greedy algorithm
+from `1/Q1` never terminates. -/
 theorem inMid57_greedy_never_stops {Q1 : Nat} (hM : InMid57 Q1) :
     GreedyNeverStops 5 7 1 Q1 := by
   have hd := steps2_to_7_of_inMid57 hM

@@ -10,9 +10,9 @@ import GreedyEgyptianOneModThree
 /-!
 # Axiom audit
 
-`#print axioms` for every public theorem across the import closure of
-`GreedyEgyptianOneModThree` (all 16 compared theorems of `Challenge.lean` plus
-all supporting library and sanity theorems). Each may depend only on `propext`,
+`#print axioms` for each declaration explicitly listed below.
+These 78 declarations are the explicitly declared public theorems of
+`GreedyEgyptianOneModThree`, including all 16 compared theorems. Each may depend only on `propext`,
 `Classical.choice`, and `Quot.sound`.
 
 Generated and checked by AI systems.

@@ -1,14 +1,648 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "5960b84c6a89546c9daf012344aac905c829362ac9f66ae2243e6bf44e08d483",
-      "source_lines": 45,
-      "reader_sha256": "927c9718089ed54efb86db5cac4caeb628838098a20691d26fbe6b10c49f4674",
-      "reader_lines": 60,
-      "summary": "standalone reader metadata export"
+      "path": "Challenge.lean",
+      "source_sha256": "cc1241bf23b020c19d2e329b46e40e2eb0bb57ffa8b3400f6f46bc70449dc82a",
+      "source_lines": 248,
+      "reader_sha256": "cc1241bf23b020c19d2e329b46e40e2eb0bb57ffa8b3400f6f46bc70449dc82a",
+      "reader_lines": 248,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "246d5fda6936fb57447ca56f2c0618cb816a244ded45e5bd5ea034e62a7f0400",
+      "dossier_code_sha256": "ceea8696b0a8aa4caa692321f6440fd6d78cb0f1683b570fcf1d88ae01155019",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "GreedyEgyptianOneModThree.lean",
+      "source_sha256": "b07e5d4df89b3844555bdb73b161d6b332c33c42f0e0143e5ac4243df3403ed7",
+      "source_lines": 23,
+      "reader_sha256": "b07e5d4df89b3844555bdb73b161d6b332c33c42f0e0143e5ac4243df3403ed7",
+      "reader_lines": 23,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ea80ac8c3d2f21703c589621447ebc8f13518aecbd0a0e1ba2024a6fa59cfc3d",
+      "dossier_code_sha256": "51db33465007d37f5dd048bdad8be2f1198044fca5a0412e8c368b6082a7e360",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "GreedyEgyptianOneModThree/Core.lean",
+      "source_sha256": "0403eccde730736a83a2ecb51ccd1beb1a1e7d98e53386ab540954607f2d698d",
+      "source_lines": 339,
+      "reader_sha256": "0403eccde730736a83a2ecb51ccd1beb1a1e7d98e53386ab540954607f2d698d",
+      "reader_lines": 339,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "46afed52e2410334116efef44b34051b373a15717d5afd98476629a2f6465b4c",
+      "dossier_code_sha256": "2d4569ccb5cf69bcb760a1815b2a66e63586bcb09ff974fa707a2d2b6b1b8425",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "GreedyEgyptianOneModThree/Defs.lean",
+      "source_sha256": "57e4f68e03ce287c8ebaed7b2a2877efc2e24273a08939a9a9143cde0229eb8c",
+      "source_lines": 88,
+      "reader_sha256": "57e4f68e03ce287c8ebaed7b2a2877efc2e24273a08939a9a9143cde0229eb8c",
+      "reader_lines": 88,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a6c6f8d77de5fb37afbafae18592ab760558266b422d87059f1b89d9c158bd46",
+      "dossier_code_sha256": "7a7fce39a7043b31543ad07a1b28686e5e6488ade24e6daa5dacd57881c5c188",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "GreedyEgyptianOneModThree/FiveModSeven.lean",
+      "source_sha256": "4ecd86592dcddb66a5eab7f1b3621bac4c1e428afbb5fc2808b9d66402e65fdc",
+      "source_lines": 747,
+      "reader_sha256": "4ecd86592dcddb66a5eab7f1b3621bac4c1e428afbb5fc2808b9d66402e65fdc",
+      "reader_lines": 747,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9a036fcae76f3af9bd12aa143e6d5e508e624fc0ebcc81b976bd36242a5dd8b2",
+      "dossier_code_sha256": "d307bcead1f110fe1693912004d0c6bb6cfe2d8ba0ecf97435d0b85a8b692a38",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          559,
+          false,
+          "decl_doc"
+        ],
+        [
+          612,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "GreedyEgyptianOneModThree/OneModThree.lean",
+      "source_sha256": "853d7c6f1a44e886a4657f07f85d503372cfd916623e627af7ee9676e23ce733",
+      "source_lines": 1157,
+      "reader_sha256": "853d7c6f1a44e886a4657f07f85d503372cfd916623e627af7ee9676e23ce733",
+      "reader_lines": 1157,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7c7e08569fdb2919f3e201d3965c36de4c60465435894d334c9c6f432e2c6e1f",
+      "dossier_code_sha256": "b2a135ab876e83d16732e8387e9a36fe369893300d29509afac2485f07ccd602",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          441,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "decl_doc"
+        ],
+        [
+          491,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ],
+        [
+          647,
+          false,
+          "decl_doc"
+        ],
+        [
+          676,
+          false,
+          "decl_doc"
+        ],
+        [
+          794,
+          false,
+          "decl_doc"
+        ],
+        [
+          822,
+          false,
+          "decl_doc"
+        ],
+        [
+          870,
+          false,
+          "decl_doc"
+        ],
+        [
+          987,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "GreedyEgyptianOneModThree/Sanity.lean",
@@ -38,34 +672,51 @@
       ]
     },
     {
+      "path": "GreedyEgyptianOneModThree/Verify.lean",
+      "source_sha256": "feb3ca174575bfbd5a8cbf10a85bb8e3deda7945392a4ac59dd14b5669eb0ed6",
+      "source_lines": 103,
+      "reader_sha256": "feb3ca174575bfbd5a8cbf10a85bb8e3deda7945392a4ac59dd14b5669eb0ed6",
+      "reader_lines": 103,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b397c1360347723df1780d8a778c18b52719bf94c6bf5ea47de2c900b546d4da",
+      "dossier_code_sha256": "5b8a0e64ea270ca41e98db2e1f8c76c658930485ec3abf5c09464834818487b9",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "GreedyEgyptianOneModThree/fidelity.json",
-      "source_sha256": "9a81623be5f86c3f65cca92f122104321ee8a283c3c6641441cf7015bcdd515e",
-      "source_lines": 465,
-      "reader_sha256": "f8aed783e73ca6e477156b801a5565d5ee266d40640ccf65150cebe8b01730cd",
-      "reader_lines": 405,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "06942a6546ca517dccd499b1c7f1c5de09d7517030b01dbf1c0decf959e30b0e",
+      "source_lines": 221,
+      "reader_sha256": "bc228724a6c4142eeda329bdc9c25f6a20a5a0a631c9d42465e0c92b5db0818a",
+      "reader_lines": 203,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "GreedyEgyptianOneModThree/receipt.json",
-      "source_sha256": "847fe95628320d2ce838c0abc8226a179aafc562e4fa3e494d8d52052cab3757",
-      "source_lines": 1689,
-      "reader_sha256": "8dbf53e66f8635bd2366162bb360f14cbd3af597db061d41462c14b882093716",
-      "reader_lines": 1428,
+      "source_sha256": "b9c5dbbb21ba4443183dfd911b5fba630966316a87ebb087443b8c7c847a00b6",
+      "source_lines": 1746,
+      "reader_sha256": "ea06039281e3d4837b9967f612fe292e3b79f518f88bb0ef27f62d41c6d20429",
+      "reader_lines": 1446,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "21c29fb4e3e113d20c62c2c75c0965218e51304f74a400e01a6910886071fec0",
+      "source_sha256": "68f9f45efb472bf2b2dfd42d1aee83fa9e5a9c3710929ee253e478a83b237b14",
       "source_lines": 40,
-      "reader_sha256": "1e2aaf57208cd0ab577de8b75f50281ddaa9398b016748f45ef5cf7841ea28c6",
+      "reader_sha256": "a6704a3b044d1491b3dd190c30652cf89d427a303f3eb3fbc5ee33e684a037db",
       "reader_lines": 42,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "0da24905aecf773bdcd8f1dee2b0d9872035a4bf18420d367a70e76870b795d0",
+      "source_sha256": "cd61743d9bebaa20dfd3ed2b8e77d049a98814bebe489a57de80d796f28b9147",
       "source_lines": 153,
-      "reader_sha256": "42836c83300cce392d1aa6141efe4ceaa5ee9d53f8cdc2fe2fec0484a43a0f4f",
+      "reader_sha256": "a6daf2e3537444d22faee7851dc4bf4b1f1339c11a3e87359115d8a38a9515cc",
       "reader_lines": 153,
       "summary": "standalone reader metadata export"
     }

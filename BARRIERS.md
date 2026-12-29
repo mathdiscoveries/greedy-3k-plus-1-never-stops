@@ -4,7 +4,7 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 
 ## Formalization Status (16 of 16 Compared Theorems Pure-Kernel)
 
-All 16 compared theorems in `Challenge.lean` (`comparator.json`: 10 main, 6 supporting) are proved in pure core Lean 4.35 with zero Mathlib imports, zero `sorry` outside `Challenge.lean`, zero `native_decide`, zero custom axioms, and zero external hypotheses (`external_hypotheses = []`). Standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
+All 16 compared theorems in `Challenge.lean` (listed in `comparator.json`, counted in the paper source note in `formalization.yaml` as 10 main and 6 auxiliary) are proved in pure core Lean 4.35 with zero Mathlib imports, zero `sorry` outside `Challenge.lean`, zero `native_decide`, zero custom axioms, and zero external hypotheses (`external_hypotheses = []`). Standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Explicitly Outside the Formalized Theorems (Open Problems and Excluded Scope)
 

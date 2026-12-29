@@ -16,8 +16,8 @@ public import GreedyEgyptianOneModThree.Sanity
 
 Root of the pure core Lean 4 library (zero Mathlib imports). `Challenge.lean`
 holds the frozen compared statements; `Solution.lean` re-exports this library;
-`GreedyEgyptianOneModThree/Verify.lean` prints the axiom footprint of every
-compared and supporting theorem.
+`GreedyEgyptianOneModThree/Verify.lean` prints the axiom footprint of each
+declaration explicitly listed there.
 
 Generated and checked by AI systems.
 -/

@@ -244,7 +244,8 @@ private theorem isGreedyDenom_unique {c k p q d1 d2 : Nat}
   have h21 : d2 ≤ d1 := h2.2.2.2 d1 h1.2.1 h1.2.2.1
   omega
 
-/-- **Strict denominator growth and memoryless-to-distinct implication (`c * p < q`, `k * p ≤ q`).** -/
+/-- **Strict denominator growth and memoryless-to-distinct implication, for `0 < c`, `0 < k`,
+`0 < q`, `c * p < q` and `k * p ≤ q`.** -/
 theorem greedy_never_stops_implies_distinct (c k p q : Nat) (hc : 0 < c) (hk : 0 < k)
     (hq : 0 < q) (hcp : c * p < q) (hkp : k * p ≤ q) :
     (∀ s : Nat → Nat × Nat, s 0 = (p, q) → (∀ n : Nat, GreedyStep c k (s n) (s (n + 1))) →

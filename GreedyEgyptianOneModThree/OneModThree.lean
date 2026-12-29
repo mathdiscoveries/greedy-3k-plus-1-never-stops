@@ -509,8 +509,9 @@ private theorem gcd_of_mul_eq_succ {a m q : Nat} (h : a * m = q + 1) (ha : 1 < a
   rw [ha_eq]
   exact gcd_succ_self (a - 1)
 
-/-- Core six-step invariant theorem: every `Q` in `InTrap` executes 6 exact steps
-(valid simultaneously for `1 mod 3` and `1 mod 6`) and lands on `InTrap (nextTrapQ Q)`. -/
+/-- For every `Q` in `InTrap`, the orbit from `1/Q` executes 6 exact steps
+valid simultaneously for `1 mod 3` and `1 mod 6` and reaches `1 / (nextTrapQ Q)`
+with `InTrap (nextTrapQ Q)`. -/
 theorem sixStep_of_inTrap {Q : Nat} (hQ : InTrap Q) : SixStepData Q := by
   have hge : 77 ≤ Q := inTrap_ge_77 hQ
   have ⟨hQ2, hQ3, hQ7, hQ25⟩ := (inTrap_iff_mods Q).1 hQ
