@@ -8,9 +8,9 @@ All 16 compared theorems in `Challenge.lean` (listed in `comparator.json`, count
 
 ## Explicitly Outside the Formalized Theorems (Open Problems and Excluded Scope)
 
-1. **Two-ending staircase conjecture (open problem):** The conjecture that every positive rational `p / q` with `3 ∤ q` under the `1 mod 3` restricted greedy algorithm either terminates at `0` or enters the 22-class six-step staircase is open (supported only by finite computational censuses in the companion archive) and is not claimed or formalized as a theorem.
+1. **Two-ending staircase conjecture (open problem):** The conjecture that every positive rational `p / q` with `3 ∤ q` under the `1 mod 3` restricted greedy algorithm either terminates at `0` or enters the 22-class six-step staircase is open (supported only by finite computational censuses, such as the one in Section 6 of the companion paper) and is not claimed or formalized as a theorem.
 2. **Stein's odd-denominator case of Erdős Problem #282 (open problem):** Whether the greedy algorithm with distinct odd denominators terminates for every rational in `(0, 1)` whose reduced denominator is odd remains open and is outside this package.
-3. **Further progressions beyond `1 mod 3`, `1 mod 6`, and `5 mod 7`:** Additional arithmetic progressions scanned experimentally in the archival dossier are not part of the formalized theorem statements.
+3. **Further progressions beyond `1 mod 3`, `1 mod 6`, and `5 mod 7`:** No compared theorem states a trap, a non-terminating start or a finite decomposition for any other arithmetic progression. The only compared theorem about general progressions `c, c + k, c + 2k, …` is `greedy_never_stops_implies_distinct`: for natural numbers `c, k, p, q` with `0 < c`, `0 < k`, `0 < q`, `c * p < q` and `k * p ≤ q`, the chosen denominators increase strictly along every infinite memoryless orbit from `p / q`, and memoryless non-termination from `p / q` implies distinct-denominator non-termination.
 
 ## Background Literature Attribution and Verification Boundary
 

@@ -698,25 +698,25 @@
     },
     {
       "path": "GreedyEgyptianOneModThree/receipt.json",
-      "source_sha256": "b9c5dbbb21ba4443183dfd911b5fba630966316a87ebb087443b8c7c847a00b6",
-      "source_lines": 1746,
-      "reader_sha256": "ea06039281e3d4837b9967f612fe292e3b79f518f88bb0ef27f62d41c6d20429",
-      "reader_lines": 1446,
+      "source_sha256": "d48820bb3edd6d11fb0415df030e055ab11720ea945659db2ad607fe462b65cf",
+      "source_lines": 1749,
+      "reader_sha256": "c72e869953c30880f8752788667e53b12dc4f2eb82d8d92efd9aaec8aef5dbd6",
+      "reader_lines": 1447,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "68f9f45efb472bf2b2dfd42d1aee83fa9e5a9c3710929ee253e478a83b237b14",
+      "source_sha256": "16124f4293e4800b82f6c0cea66447eee99afd2c3d0343abe2fcd475e30e0b26",
       "source_lines": 40,
-      "reader_sha256": "a6704a3b044d1491b3dd190c30652cf89d427a303f3eb3fbc5ee33e684a037db",
+      "reader_sha256": "7378fe24870685564c1b400d2b74c2b16dd6a1aa502fa292aec980f52be17f0b",
       "reader_lines": 42,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "cd61743d9bebaa20dfd3ed2b8e77d049a98814bebe489a57de80d796f28b9147",
+      "source_sha256": "d665fc87e0ebb83e667cb1d4ff47626fdb56e9d545ff4bf4fbed63016bbb1ac8",
       "source_lines": 153,
-      "reader_sha256": "a6daf2e3537444d22faee7851dc4bf4b1f1339c11a3e87359115d8a38a9515cc",
+      "reader_sha256": "44431094b4dcca4738dc0565be5d94e85a0307975ed6361cbe981dbcd4714840",
       "reader_lines": 153,
       "summary": "standalone reader metadata export"
     }

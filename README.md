@@ -1,4 +1,4 @@
-# Non-Termination of Restricted Greedy Egyptian Fractions in 1 mod 3, 1 mod 6, and 5 mod 7 (Erdős Problem #282)
+# Greedy 3k+1 Egyptian fractions (anticipated by PR #7716)
 
 Pure core Lean 4.35 (zero Mathlib imports) formalization packaged for the Palomar Registry.
 
@@ -22,7 +22,7 @@ Each `#print axioms` line emitted by `GreedyEgyptianOneModThree/Verify.lean` mat
 ## Scope Boundary
 
 - **Proved in Lean 4 (16 of 16 solution signatures match `Challenge.lean`):** Prime-power characterization of the 22-class `1 mod 3` trap modulo `1050`; strict growth of the chosen denominators along every infinite memoryless orbit from `p/q`, and transfer of non-termination from the memoryless to the distinct-denominator rule, for natural numbers `c, k, p, q` with `0 < c`, `0 < k`, `0 < q`, `c * p < q` and `k * p ≤ q`; elementary single-step, four-step, and modulo-`5` staircase lemmas for `Q = 6c - 1`; periodic `1, 2, 3, 4, 5, 6` lowest-terms staircase closure on all 22 classes; non-termination witnesses `3/17`, `1/77`, and `1/119` for `1 mod 3` with explicit finite distinct unit-fraction decompositions; `1 mod 6` non-termination and common `1 mod 3` / `1 mod 6` shared-orbit theorem on all 22 trap classes and `3/17` plus a 5-term `1 mod 6` decomposition of `1/77`; the `5 mod 7` companion trap modulo `5439` (`{5254, 5401}`) with its seven-phase lowest-terms staircase `1, 1, 3, 7, 1, 3, 1`, witness `2/31`, and an explicit 8-term decomposition; and the `1 mod 3` term-count residue law `|ds| * q ≡ p (mod 3)`.
-- **Explicitly outside the formalized theorems (see `BARRIERS.md`):** The wider two-ending staircase conjecture (open; checked computationally only on finite censuses in the archive dossier), Stein's odd-denominator case of Erdős Problem #282 (open), and further unreviewed progressions beyond `5 mod 7`.
+- **Explicitly outside the formalized theorems (see `BARRIERS.md`):** The wider two-ending staircase conjecture (open; checked computationally only on finite censuses, such as the one in Section 6 of the companion paper), Stein's odd-denominator case of Erdős Problem #282 (open), and traps, non-terminating starts and finite decompositions for progressions other than `1 mod 3`, `1 mod 6`, and `5 mod 7`.
 
 The companion paper reports its separate statement comparison in Section 5. Proposition 14 states both directions of the residue criterion and Theorem 15 includes the start `3/17`.
 
