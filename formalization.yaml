@@ -67,9 +67,9 @@ sources:
     id: "https://doi.org/10.5281/zenodo.24692195"
     type: paper
     location: "https://doi.org/10.5281/zenodo.24692195"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Read in full. Computational background for the companion paper only: its Theorem 2 gives, for odd denominators, the modular replay that the paper's census uses for 1 mod 3. No theorem of this package rests on it, and it treats neither the traps nor the three progressions of this package."
+    note: "Read in full. Its Theorem 2 gives a modular replay for odd denominators, which the companion paper adapts to 1 mod 3 for the finite census in its Section 6. No theorem of this package rests on it, and it treats neither the traps nor the three progressions of this package."
   - title: "Erdős Problem 282: A Gap Criterion for Greedy Egyptian-Fraction Termination"
     authors:
       - "Yi Yu"
@@ -112,7 +112,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via GreedyEgyptianOneModThree/Verify.lean (78 public theorems and lemmas explicitly listed; zero sorry, zero native_decide, standard axioms only in Solution.lean and the audited library; Challenge.lean holds the intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment mapped all 16 formal Lean theorem statements against their informal mathematical statements; the pinned GreedyEgyptianOneModThree/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, and all 14 domain-model checks. No human mathematician has yet refereed the proof."
+  notes: "Checked via GreedyEgyptianOneModThree/Verify.lean (78 public theorems and lemmas explicitly listed; zero sorry, zero native_decide, standard axioms only in Solution.lean and the audited library; Challenge.lean holds the intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment mapped all 16 formal Lean theorem statements against their informal mathematical statements; the pinned GreedyEgyptianOneModThree/fidelity.json records the claim-mapping ledger and hypothesis-satisfiability witness references. GreedyEgyptianOneModThree/receipt.json lists the 14 domain-model definitions under kernel_fidelity.domain_model_surface, the affirmative and negative tests that cover them under kernel_fidelity.definition_tests, and the Sanity.lean theorems with their statements under kernel_fidelity.sanity_theorems. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "GreedyEgyptianOneModThree"

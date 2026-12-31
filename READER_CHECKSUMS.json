@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "c63188b7893d8a1c873a9620f2d470af9d14a1b186564fec71bd2de994b50953",
+      "source_lines": 55,
+      "reader_sha256": "c345b9016ee594c436cea9ac32780f33320cb595840b571dd63ad68bd99b0f90",
+      "reader_lines": 65,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "Challenge.lean",
       "source_sha256": "cc1241bf23b020c19d2e329b46e40e2eb0bb57ffa8b3400f6f46bc70449dc82a",
       "source_lines": 248,
@@ -690,15 +698,15 @@
     },
     {
       "path": "GreedyEgyptianOneModThree/fidelity.json",
-      "source_sha256": "06942a6546ca517dccd499b1c7f1c5de09d7517030b01dbf1c0decf959e30b0e",
-      "source_lines": 221,
-      "reader_sha256": "bc228724a6c4142eeda329bdc9c25f6a20a5a0a631c9d42465e0c92b5db0818a",
-      "reader_lines": 203,
+      "source_sha256": "5200deedc390571e3211cb8c36a5c9e0c79d2d9ef01976d4e414bc590d087f18",
+      "source_lines": 225,
+      "reader_sha256": "77891b5967679e50d91d3d05bafc072ea09000337a426f5f54576d3d17e7557b",
+      "reader_lines": 202,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "GreedyEgyptianOneModThree/receipt.json",
-      "source_sha256": "d48820bb3edd6d11fb0415df030e055ab11720ea945659db2ad607fe462b65cf",
+      "source_sha256": "709c48ce240a5fa907f52c76571d747c8fe941a2d259a40a9ec7c751b2e934d6",
       "source_lines": 1749,
       "reader_sha256": "c72e869953c30880f8752788667e53b12dc4f2eb82d8d92efd9aaec8aef5dbd6",
       "reader_lines": 1447,
@@ -706,17 +714,17 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "16124f4293e4800b82f6c0cea66447eee99afd2c3d0343abe2fcd475e30e0b26",
+      "source_sha256": "d088e729a22a3005604cf249e61d5bff2fc25a5fc8a14111d898ad8ab4bd095d",
       "source_lines": 40,
-      "reader_sha256": "7378fe24870685564c1b400d2b74c2b16dd6a1aa502fa292aec980f52be17f0b",
+      "reader_sha256": "10dd1ac58338e67955059fbc544014f2b3aa751bdc75f36623459add23e10401",
       "reader_lines": 42,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "d665fc87e0ebb83e667cb1d4ff47626fdb56e9d545ff4bf4fbed63016bbb1ac8",
+      "source_sha256": "de0dcb7b37ddb4fce92a0927feb3264d2937749281200f9f2ec92412fc8af377",
       "source_lines": 153,
-      "reader_sha256": "44431094b4dcca4738dc0565be5d94e85a0307975ed6361cbe981dbcd4714840",
+      "reader_sha256": "5b56965558cb83e69f3f676051b4105e17a6615f2849b956fcb75e312e6d4479",
       "reader_lines": 153,
       "summary": "standalone reader metadata export"
     }

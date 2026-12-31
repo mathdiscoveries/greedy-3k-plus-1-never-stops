@@ -54,6 +54,11 @@
       "identifier": "10.5281/zenodo.24719208",
       "relation": "references",
       "resource_type": "publication"
+    },
+    {
+      "identifier": "https://zbmath.org/3675978",
+      "relation": "references",
+      "resource_type": "publication-book"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."

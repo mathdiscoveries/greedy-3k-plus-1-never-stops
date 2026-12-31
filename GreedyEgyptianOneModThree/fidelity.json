@@ -1,17 +1,19 @@
 {
   "schema_version": 2,
-  "target": "GreedyEgyptianOneModThree",
   "discipline": "pure-math",
   "sources_sha256": "9c767e9053b55b9b5e4c4bb15a4c58f852182295fe9199306ad12359184eb354",
+  "verdict": "PASS",
+  "blocking_reds": 0,
   "scope": {
     "axiom_reports": 78,
     "compared_theorems": 16,
     "supporting": 62,
-    "note": "GreedyEgyptianOneModThree/Verify.lean runs #print axioms on 78 declarations: the 16 library theorems that prove the statements compared in Challenge.lean and 62 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. The supporting field counts queries outside the comparison list."
+    "note": "GreedyEgyptianOneModThree/Verify.lean runs #print axioms on 78 declarations: the 16 library theorems that prove the statements compared in Challenge.lean and 62 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
+  "footgun_signoffs": [],
   "claims": [
     {
-      "id": "C01",
+      "id": "claim_1",
       "is_main": false,
       "informal_statement": "A natural number `Q` lies in `InTrap` if and only if `Q ≡ 1 (mod 2)`, `Q ≡ 2 (mod 3)`, `Q ≡ 0 or 5 (mod 7)`, and `Q mod 25 ∈ {2, 4, 6, 7, 9, 14, 16, 17, 19, 21, 24}`.",
       "lean_theorem": "GreedyEgyptianOneModThree.inTrap_iff_prime_powers",
@@ -19,10 +21,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Lean proves an equivalence for every natural Q. The two alternatives modulo 7 and the full list modulo 25 match. By congrMod_iff_mod_eq and the bounds on the listed residues, the existential congruence modulo 25 is exactly the stated remainder test."
+      "justification": "Matches `GreedyEgyptianOneModThree.inTrap_iff_prime_powers` in `Challenge.lean` and its automated statement-to-Lean assessment: for all `Q: Nat`, `GreedyEgyptianOneModThree.InTrap Q` (defined via the exact 22 residues in `GreedyEgyptianOneModThree.trapResidues` modulo `1050`) holds if and only if `GreedyEgyptianOneModThree.CongrMod 2 Q 1`, `GreedyEgyptianOneModThree.CongrMod 3 Q 2`, `GreedyEgyptianOneModThree.CongrMod 7 Q 0 ∨ GreedyEgyptianOneModThree.CongrMod 7 Q 5`, and `∃ r ∈ [2, 4, 6, 7, 9, 14, 16, 17, 19, 21, 24], GreedyEgyptianOneModThree.CongrMod 25 Q r`. Because `GreedyEgyptianOneModThree.CongrMod` coincides with remainder equality for positive moduli (`GreedyEgyptianOneModThree.congrMod_iff_mod_eq`), the equivalence is exact with no hidden restrictions."
     },
     {
-      "id": "C02",
+      "id": "claim_2",
       "is_main": false,
       "informal_statement": "For any `c, k, p, q : Nat` with `0 < c`, `0 < k`, `0 < q`, `c * p < q`, and `k * p ≤ q`, along every infinite memoryless greedy orbit `s` starting at `(p, q)` the chosen greedy denominators strictly increase at every step (`d1 < d2`), and consequently `GreedyNeverStops c k p q` implies `DistinctGreedyNeverStops c k p q`.",
       "lean_theorem": "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct",
@@ -31,10 +33,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous",
-      "justification": "All five hypotheses are present, including strict c*p < q and weak k*p ≤ q. The first conjunct quantifies over every infinite orbit, index and pair of consecutive minima. The second gives the implication to the unused-denominator rule. At the witness parameters greedyNeverStops_pos also supplies the orbit required inside the implication."
+      "justification": "Matches `GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct` in `Challenge.lean` and its automated statement-to-Lean assessment: under the exact hypotheses `0 < c`, `0 < k`, `0 < q`, `c * p < q`, and `k * p ≤ q`, it proves both strict increase `d1 < d2` for consecutive `GreedyEgyptianOneModThree.IsGreedyDenom` choices along every infinite `GreedyEgyptianOneModThree.GreedyStep` orbit from `(p, q)` and the implication `GreedyEgyptianOneModThree.GreedyNeverStops c k p q → GreedyEgyptianOneModThree.DistinctGreedyNeverStops c k p q`. Outer hypotheses are witnessed by `GreedyEgyptianOneModThree.greedy_never_stops_implies_distinct_nonvacuous` in `GreedyEgyptianOneModThree/Sanity.lean`, and the inner premise holds at `(1, 3, 1, 77)` by `GreedyEgyptianOneModThree.greedyNeverStops_pos`."
     },
     {
-      "id": "C03",
+      "id": "claim_3",
       "is_main": true,
       "informal_statement": "For every `Q` with `InTrap Q`, there is an infinite `GreedyStep 1 3` orbit `s` from `(1, Q)` whose reduced fractions at steps `6b, 6b + 1, 6b + 2, 6b + 3, 6b + 4, 6b + 5` have exact lowest-terms numerators `1, 2, 3, 4, 5, 6` respectively, with the denominator `q0` at every `6b` again satisfying `InTrap q0`.",
       "lean_theorem": "GreedyEgyptianOneModThree.trap_six_step_staircase",
@@ -43,10 +45,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous",
-      "justification": "For each trapped Q, Lean fixes one sequence from (1,Q) with a step at every index. For every block b the six IsLowestTerms tests give 1,2,3,4,5,6 in order, with InTrap on the reduced denominator at 6*b. The recurrence requires precisely this return condition."
+      "justification": "Matches `GreedyEgyptianOneModThree.trap_six_step_staircase` in `Challenge.lean` and its automated statement-to-Lean assessment: for every `Q` satisfying `GreedyEgyptianOneModThree.InTrap Q`, it exhibits an infinite `GreedyEgyptianOneModThree.GreedyStep 1 3` sequence `s` with `s 0 = (1, Q)` such that for every `b: Nat`, there exist `q0, q1, q2, q3, q4, q5` with `GreedyEgyptianOneModThree.InTrap q0` and `GreedyEgyptianOneModThree.IsLowestTerms` witnessing lowest-terms numerators `1, 2, 3, 4, 5, 6` at `6 * b` through `6 * b + 5`. Non-vacuity is witnessed by `GreedyEgyptianOneModThree.trap_six_step_staircase_nonvacuous`."
     },
     {
-      "id": "C04",
+      "id": "claim_4",
       "is_main": true,
       "informal_statement": "For every `Q` with `InTrap Q`, both the distinct-denominator and memoryless `1 mod 3` greedy algorithms starting at `1 / Q` never terminate.",
       "lean_theorem": "GreedyEgyptianOneModThree.inTrap_never_stops",
@@ -55,10 +57,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous",
-      "justification": "The sole hypothesis is InTrap Q. The two conjuncts give the distinct and memoryless infinite runs from (1,Q) for c=1 and k=3. The bound needed for strict growth follows from inTrap_ge_77."
+      "justification": "Matches `GreedyEgyptianOneModThree.inTrap_never_stops` in `Challenge.lean` and its automated statement-to-Lean assessment: for every `Q` satisfying `GreedyEgyptianOneModThree.InTrap Q`, it proves both `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 Q` and `GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 Q`. Non-vacuity is witnessed by `GreedyEgyptianOneModThree.inTrap_never_stops_nonvacuous`."
     },
     {
-      "id": "C05",
+      "id": "claim_5",
       "is_main": true,
       "informal_statement": "For `3/17` and denominators `1 mod 3`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[7, 34, 238]` is a finite distinct `1 mod 3` unit-fraction sum for `3/17` (`3/17 = 1/7 + 1/34 + 1/238`).",
       "lean_theorem": "GreedyEgyptianOneModThree.three_seventeenths_counterexample",
@@ -66,10 +68,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Both infinite runs start at (3,17) with progression 3t+1. The proof reaches the trapped unit denominator 176953033439. The separate sum conjunct checks [7,34,238] for distinctness, admissibility, positivity and equality to 3/17."
+      "justification": "Matches `GreedyEgyptianOneModThree.three_seventeenths_counterexample` in `Challenge.lean` and its automated statement-to-Lean assessment: it proves the conjunction of `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 3 17`, `GreedyEgyptianOneModThree.GreedyNeverStops 1 3 3 17`, and `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 3 17 [7, 34, 238]`, where `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum` enforces duplicate-freeness, positivity, membership in `GreedyEgyptianOneModThree.InProg 1 3`, and exact rational equality via `GreedyEgyptianOneModThree.unitSum`."
     },
     {
-      "id": "C06",
+      "id": "claim_6",
       "is_main": true,
       "informal_statement": "For `1/77` and denominators `1 mod 3`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[88, 616]` is a finite distinct `1 mod 3` unit-fraction sum for `1/77` (`1/77 = 1/88 + 1/616`).",
       "lean_theorem": "GreedyEgyptianOneModThree.one_seventy_seventh_counterexample",
@@ -77,10 +79,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "The proof uses membership of 77 in InTrap for both runs from (1,77). IsDistinctUnitFractionSum checks exactly [88,616] in progression 3t+1 and the cross product for 1/77."
+      "justification": "Matches `GreedyEgyptianOneModThree.one_seventy_seventh_counterexample` in `Challenge.lean` and its automated statement-to-Lean assessment: it proves `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 77`, `GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 77`, and `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 77 [88, 616]`."
     },
     {
-      "id": "C07",
+      "id": "claim_7",
       "is_main": true,
       "informal_statement": "For `1/119` and denominators `1 mod 3`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[136, 952]` is a finite distinct `1 mod 3` unit-fraction sum for `1/119` (`1/119 = 1/136 + 1/952`).",
       "lean_theorem": "GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample",
@@ -88,10 +90,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Lean establishes InTrap 119 locally and obtains both infinite runs from (1,119). The final conjunct verifies the two distinct positive denominators [136,952] in progression 3t+1 and their reciprocal sum."
+      "justification": "Matches `GreedyEgyptianOneModThree.one_one_hundred_nineteenth_counterexample` in `Challenge.lean` and its automated statement-to-Lean assessment: it proves `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 3 1 119`, `GreedyEgyptianOneModThree.GreedyNeverStops 1 3 1 119`, and `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 1 119 [136, 952]`."
     },
     {
-      "id": "C08",
+      "id": "claim_8",
       "is_main": true,
       "informal_statement": "Restricting denominators to `1 mod 6` (`1, 7, 13, 19, ...`), both the distinct-denominator and memoryless greedy algorithms never terminate from `1 / Q` for every `Q` with `InTrap Q` nor from `3/17`, and `[85, 1285, 4369, 4675, 764575]` is a finite distinct `1 mod 6` unit-fraction sum for `1/77` (`1/77 = 1/85 + 1/1285 + 1/4369 + 1/4675 + 1/764575`).",
       "lean_theorem": "GreedyEgyptianOneModThree.one_mod_six_never_stops",
@@ -99,10 +101,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "The universal branch covers both rules for every trapped unit input in progression 6t+1. Both predicates also hold at (3,17), where the proof establishes growth on the tail from (4,119) and prepends 7. The finite list [85,1285,4369,4675,764575] is checked for 1/77."
+      "justification": "Matches `GreedyEgyptianOneModThree.one_mod_six_never_stops` in `Challenge.lean` and its automated statement-to-Lean assessment: it proves both `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 6 1 Q` and `GreedyEgyptianOneModThree.GreedyNeverStops 1 6 1 Q` for every `Q` with `GreedyEgyptianOneModThree.InTrap Q` (non-vacuously inhabited via `GreedyEgyptianOneModThree.inTrap_pos`), both `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 1 6 3 17` and `GreedyEgyptianOneModThree.GreedyNeverStops 1 6 3 17`, and `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 6 1 77 [85, 1285, 4369, 4675, 764575]`."
     },
     {
-      "id": "C09",
+      "id": "claim_9",
       "is_main": true,
       "informal_statement": "For every `Q` with `InTrap57 Q` (`Q ≡ 5254` or `5401 (mod 5439)`), both the distinct-denominator and memoryless `5 mod 7` greedy algorithms starting at `1 / Q` never terminate.",
       "lean_theorem": "GreedyEgyptianOneModThree.inTrap57_never_stops",
@@ -111,10 +113,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous",
-      "justification": "InTrap57 covers both 5254 and 5401 modulo 5439 with arbitrary natural quotient. The theorem gives both infinite runs from (1,Q) in progression 7t+5. The proof derives the intermediate residue conditions from trap membership."
+      "justification": "Matches `GreedyEgyptianOneModThree.inTrap57_never_stops` in `Challenge.lean` and its automated statement-to-Lean assessment: for every `Q` satisfying `GreedyEgyptianOneModThree.InTrap57 Q` (defined via `GreedyEgyptianOneModThree.trap57Residues`, namely `[5254, 5401]` modulo `5439`), it proves both `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 5 7 1 Q` and `GreedyEgyptianOneModThree.GreedyNeverStops 5 7 1 Q`. Non-vacuity is witnessed by `GreedyEgyptianOneModThree.inTrap57_never_stops_nonvacuous`."
     },
     {
-      "id": "C10",
+      "id": "claim_10",
       "is_main": true,
       "informal_statement": "For `2/31` and denominators `5 mod 7`, both the distinct-denominator and memoryless greedy algorithms never terminate, yet `[33, 40, 152, 572, 1475, 4842, 868775, 3902652]` is a finite distinct `5 mod 7` unit-fraction sum for `2/31` (`2/31 = 1/33 + 1/40 + 1/152 + 1/572 + 1/1475 + 1/4842 + 1/868775 + 1/3902652`).",
       "lean_theorem": "GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample",
@@ -122,10 +124,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Lean proves both infinite runs from (2,31) for progression 7t+5 and verifies [33,40,152,572,1475,4842,868775,3902652] entry by entry, with no repeats and with the exact cross product for 2/31."
+      "justification": "Matches `GreedyEgyptianOneModThree.two_thirty_firsts_five_mod_seven_counterexample` in `Challenge.lean` and its automated statement-to-Lean assessment: it proves `GreedyEgyptianOneModThree.DistinctGreedyNeverStops 5 7 2 31`, `GreedyEgyptianOneModThree.GreedyNeverStops 5 7 2 31`, and `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 5 7 2 31 [33, 40, 152, 572, 1475, 4842, 868775, 3902652]`."
     },
     {
-      "id": "C11",
+      "id": "claim_11",
       "is_main": false,
       "informal_statement": "For every `p, q : Nat` and finite list `ds` of distinct positive allowed denominators satisfying `IsDistinctUnitFractionSum 1 3 p q ds`, the term count satisfies `ds.length * q ≡ p (mod 3)`.",
       "lean_theorem": "GreedyEgyptianOneModThree.stopping_term_count_mod_three",
@@ -134,10 +136,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous",
-      "justification": "The hypothesis accepts any finite distinct positive representation in progression 3t+1, including the empty representation of zero. The result is CongrMod 3 (ds.length * q) p, with no greedy-order or reduction requirement."
+      "justification": "Matches `GreedyEgyptianOneModThree.stopping_term_count_mod_three` in `Challenge.lean` and its automated statement-to-Lean assessment: for all `p, q: Nat` and `ds: List Nat`, `GreedyEgyptianOneModThree.IsDistinctUnitFractionSum 1 3 p q ds` implies `GreedyEgyptianOneModThree.CongrMod 3 (ds.length * q) p`. Non-vacuity is witnessed by `GreedyEgyptianOneModThree.stopping_term_count_mod_three_nonvacuous`."
     },
     {
-      "id": "C12",
+      "id": "claim_12",
       "is_main": true,
       "informal_statement": "For every `Q` with `InTrap57 Q`, there is an infinite `GreedyStep 5 7` orbit `s` from `(1, Q)` whose reduced fractions at steps `7b, 7b + 1, 7b + 2, 7b + 3, 7b + 4, 7b + 5, 7b + 6` have exact lowest-terms numerators `1, 1, 3, 7, 1, 3, 1` respectively, with the denominator `q0` at every `7b` again satisfying `InTrap57 q0`.",
       "lean_theorem": "GreedyEgyptianOneModThree.trap57_seven_step_staircase",
@@ -146,10 +148,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous",
-      "justification": "One sequence from (1,Q) satisfies GreedyStep 5 7 at every index. For each b the seven IsLowestTerms clauses fix the reduced numerators at 7*b through 7*b+6 to 1,1,3,7,1,3,1 and place the first reduced denominator back in InTrap57."
+      "justification": "Matches `GreedyEgyptianOneModThree.trap57_seven_step_staircase` in `Challenge.lean` and its automated statement-to-Lean assessment: for every `Q` with `GreedyEgyptianOneModThree.InTrap57 Q`, it exhibits an infinite `GreedyEgyptianOneModThree.GreedyStep 5 7` orbit `s` starting at `(1, Q)` whose states at `7 * b` through `7 * b + 6` satisfy `GreedyEgyptianOneModThree.IsLowestTerms` with numerators `1, 1, 3, 7, 1, 3, 1` and with `GreedyEgyptianOneModThree.InTrap57 q0` at each step `7 * b`. Non-vacuity is witnessed by `GreedyEgyptianOneModThree.trap57_seven_step_staircase_nonvacuous`."
     },
     {
-      "id": "C13",
+      "id": "claim_13",
       "is_main": true,
       "informal_statement": "For every `Q` with `InTrap Q`, there exist a single infinite remainder sequence `s` starting at `(1, Q)` and a single denominator sequence `D` such that at every step `n`, `D n` is simultaneously the `1 mod 3` and `1 mod 6` greedy denominator of `s n` and `s n → s (n + 1)` is simultaneously a valid `GreedyStep 1 3` and `GreedyStep 1 6` transition; the exact same common-orbit and shared-denominator property holds starting from `(3, 17)`.",
       "lean_theorem": "GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six",
@@ -157,10 +159,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "For each trapped start and separately for (3,17), one s and one D precede the universal quantifier over n. Both minimum predicates use D n and both steps use the same adjacent states. Within each progression, mutual minimality forces the step denominator to equal D n."
+      "justification": "Matches `GreedyEgyptianOneModThree.common_orbit_one_mod_three_and_six` in `Challenge.lean` and its automated statement-to-Lean assessment: both for every `Q` with `GreedyEgyptianOneModThree.InTrap Q` (non-vacuously inhabited via `GreedyEgyptianOneModThree.inTrap_pos`) starting at `(1, Q)` and starting at `(3, 17)`, it exhibits a single pair `(s, D)` satisfying `GreedyEgyptianOneModThree.IsGreedyDenom 1 3`, `GreedyEgyptianOneModThree.IsGreedyDenom 1 6`, `GreedyEgyptianOneModThree.GreedyStep 1 3`, and `GreedyEgyptianOneModThree.GreedyStep 1 6` at every `n: Nat`. Uniqueness of `GreedyEgyptianOneModThree.IsGreedyDenom` forces the subtracted denominator in both transitions to equal `D n`."
     },
     {
-      "id": "C14",
+      "id": "claim_14",
       "is_main": false,
       "informal_statement": "(1) For every `q > 0` with `q ≡ 2 (mod 3)`, `q + 2` is the `1 mod 3` greedy denominator of `1 / q`, `GreedyStep 1 3 (1, q) (2, q * (q + 2))` holds, and `q * (q + 2) + 1 = (q + 1) * (q + 1)`. (2) For every `a ≥ 2`, `q > 0`, and `m` with `q + 1 = a * m` and `m ≡ 0 (mod 3)`, `m + 1` is the `1 mod 3` greedy denominator of `a / q`, `a * (m + 1) = q + (a + 1)`, `GreedyStep 1 3 (a, q) (a + 1, q * (m + 1))` holds, and `q * (m + 1) + 1 = m * (q + a)`.",
       "lean_theorem": "GreedyEgyptianOneModThree.greedy_one_mod_three_single_step",
@@ -168,10 +170,10 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Both branches require positive q. The first uses q ≡ 2 modulo 3 and gives q+2, the stated step and square identity. The second uses a ≥ 2, q+1 = a*m and 3 ∣ m. It gives m+1, the stated step and both product identities for arbitrary such a."
+      "justification": "Matches `GreedyEgyptianOneModThree.greedy_one_mod_three_single_step` in `Challenge.lean` and its automated statement-to-Lean assessment across all hypotheses and conjuncts of both branches, using `GreedyEgyptianOneModThree.CongrMod`, `GreedyEgyptianOneModThree.IsGreedyDenom`, and `GreedyEgyptianOneModThree.GreedyStep`. Both inner universally quantified branches are non-vacuously inhabited and directly invoked on inhabited instances in `GreedyEgyptianOneModThree.one_mod_three_first_four_steps`."
     },
     {
-      "id": "C15",
+      "id": "claim_15",
       "is_main": false,
       "informal_statement": "For every `c > 0` and `Q` with `Q + 1 = 6 * c`, setting `s = c * c`, `d1 = 6 * c + 1`, `q1 = Q * d1`, `d2 = 18 * s + 1`, `q2 = q1 * d2`, `m3 = 6 * s * (36 * s + 1)`, `d3 = m3 + 1`, `q3 = q2 * d3`, `m4 = 3 * s * (36 * s + 1) * (324 * s * s + 9 * s + 1)`, and `d4 = m4 + 1`, the first four `1 mod 3` greedy denominators from `1 / Q` are `d1`, `d2`, `d3`, `d4`, the four greedy transitions `(1, Q) → (2, q1) → (3, q2) → (4, q3) → (5, q3 * d4)` hold, `q1 + 1 = 36 * s`, `q3 + 1 = 4 * m4`, `m4 ≡ 0 (mod 3)`, `4 * d4 = q3 + 5` (unreduced fourth-step numerator `5`), and `(2, q1)`, `(3, q2)`, `(4, q3)` are in lowest terms (`IsLowestTerms`).",
       "lean_theorem": "GreedyEgyptianOneModThree.one_mod_three_first_four_steps",
@@ -180,10 +182,10 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous",
-      "justification": "For positive c and Q+1 = 6*c all local formulas agree, including the polynomial for m4. Lean proves all four minima and transitions, q1+1 = 36*s, q3+1 = 4*m4, 3 ∣ m4 and 4*d4 = q3+5. The first three outputs have gcd one. The fourth numerator 5 is given before reduction."
+      "justification": "Matches `GreedyEgyptianOneModThree.one_mod_three_first_four_steps` in `Challenge.lean` and its automated statement-to-Lean assessment on all ten local definitions and all fifteen conjuncts (`GreedyEgyptianOneModThree.IsGreedyDenom`, `GreedyEgyptianOneModThree.GreedyStep`, algebraic identities, `GreedyEgyptianOneModThree.CongrMod 3 m4 0`, and `GreedyEgyptianOneModThree.IsLowestTerms` for the first three remainders). Non-vacuity is witnessed by `GreedyEgyptianOneModThree.one_mod_three_first_four_steps_nonvacuous`."
     },
     {
-      "id": "C16",
+      "id": "claim_16",
       "is_main": false,
       "informal_statement": "For every `c > 0` and `Q` with `Q + 1 = 6 * c` and the quantities `q3`, `m4`, `d4` defined as in `one_mod_three_first_four_steps`, `m4 ≡ 0` or `4 (mod 5)`, `m4 ≡ 4 (mod 5)` holds if and only if both `q3 ≡ 0 (mod 5)` and `d4 ≡ 0 (mod 5)`, and `m4 ≡ 0 (mod 5)` holds if and only if `c ≡ 0`, `2`, or `3 (mod 5)`.",
       "lean_theorem": "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five",
@@ -192,12 +194,9 @@
       "counts_as_lean": true,
       "witness_coverage": "required",
       "nonvacuous_witness": "GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous",
-      "justification": "With the same hypotheses and local formulas, the theorem gives the alternatives 0 and 4 modulo 5 and both biconditionals. Residue 4 corresponds to simultaneous divisibility of q3 and d4, and residue 0 corresponds exactly to c in classes 0,2,3."
+      "justification": "Matches `GreedyEgyptianOneModThree.one_mod_three_step4_mod_five` in `Challenge.lean` and its automated statement-to-Lean assessment on the hypotheses, all ten local definitions, and all three modulo-`5` equivalences stated via `GreedyEgyptianOneModThree.CongrMod`. Non-vacuity is witnessed by `GreedyEgyptianOneModThree.one_mod_three_step4_mod_five_nonvacuous`."
     }
   ],
-  "footgun_signoffs": [],
-  "verdict": "PASS",
-  "blocking_reds": 0,
   "external_hypotheses": [],
   "open_problems": []
 }
